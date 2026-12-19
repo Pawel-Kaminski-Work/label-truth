@@ -3,7 +3,9 @@
 The full export is a single Parquet file of about 8 GB, refreshed daily. This module
 downloads it to a temporary directory, keeps only the columns the pipeline needs and
 only the products sold in the selected countries, and writes the result to a local
-Parquet file: the bronze layer.
+Parquet file: the bronze layer. Beside it, a small JSON file records which revision of
+the export was taken and when Open Food Facts published it; the pipeline dates its
+results by that, not by the day it happens to run.
 
 Reading the file over HTTP in byte ranges was tried and rejected: the file is split
 into almost 5,000 small row groups, so even a single column takes thousands of
@@ -13,12 +15,14 @@ requests, while a full download takes well under a minute on a GitHub-hosted run
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import shutil
 import tempfile
 import time
 import urllib.request
 from collections.abc import Iterable
+from datetime import UTC, datetime
 from pathlib import Path
 
 import duckdb
@@ -26,9 +30,9 @@ import duckdb
 from label_truth import __version__
 from label_truth.report import write_step_summary
 
-SOURCE_URL = (
-    "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet"
-)
+DATASET = "openfoodfacts/product-database"
+SOURCE_URL = f"https://huggingface.co/datasets/{DATASET}/resolve/main/food.parquet"
+REVISION_API = f"https://huggingface.co/api/datasets/{DATASET}/revision/main"
 
 USER_AGENT = f"label-truth/{__version__} (+https://github.com/Pawel-Kaminski-Work/label-truth)"
 
@@ -96,6 +100,19 @@ def download(url: str, directory: Path) -> Path:
     return target
 
 
+def latest_revision() -> tuple[str, str]:
+    """The commit of the newest export and the time it was published (ISO 8601, UTC)."""
+    request = urllib.request.Request(REVISION_API, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        info = json.load(response)
+    return info["sha"], info["lastModified"]
+
+
+def pinned_url(revision: str) -> str:
+    """The export at one revision, so the file cannot change between lookup and download."""
+    return f"https://huggingface.co/datasets/{DATASET}/resolve/{revision}/food.parquet"
+
+
 def take_snapshot(source: str, countries: Iterable[str], out: Path, threads: int = 16) -> dict:
     """Write the bronze snapshot to ``out`` and return row counts per country."""
     countries = list(countries)
@@ -120,7 +137,9 @@ def take_snapshot(source: str, countries: Iterable[str], out: Path, threads: int
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
-    parser.add_argument("--source", default=SOURCE_URL, help="Parquet file path or URL")
+    parser.add_argument(
+        "--source", help="Parquet file path or URL (default: the newest Open Food Facts export)"
+    )
     parser.add_argument(
         "--countries",
         default=",".join(DEFAULT_COUNTRIES),
@@ -133,7 +152,12 @@ def main(argv: list[str] | None = None) -> int:
 
     started = time.monotonic()
     workdir = None
+    revision = exported_at = None
     source = args.source
+    if source is None:
+        revision, exported_at = latest_revision()
+        source = pinned_url(revision)
+    origin = source
     try:
         if source.startswith(("http://", "https://")):
             workdir = Path(tempfile.mkdtemp())
@@ -146,11 +170,20 @@ def main(argv: list[str] | None = None) -> int:
     finished = time.monotonic()
 
     size_mb = args.out.stat().st_size / 1e6
+    about = {
+        "source": origin,
+        "revision": revision,
+        "exported_at": exported_at,
+        "taken_at": datetime.now(UTC).isoformat(timespec="seconds"),
+        "products": counts,
+    }
+    args.out.with_suffix(".json").write_text(json.dumps(about, indent=1), encoding="utf-8")
     lines = [
         "### Bronze snapshot",
         "",
         "| Measure | Value |",
         "|---|---|",
+        f"| export published | {exported_at or 'unknown'} |",
         *(f"| products: {key} | {value:,} |" for key, value in counts.items()),
         f"| output size | {size_mb:,.1f} MB |",
         f"| download time | {downloaded - started:,.0f} s |",

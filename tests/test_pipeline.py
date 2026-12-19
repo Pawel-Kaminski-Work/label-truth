@@ -233,3 +233,8 @@ def test_second_run_compares_with_the_first(bronze, tmp_path):
         ("2026-12-18", 4, None),
         ("2026-12-19", 4, 0),
     ]
+
+
+def test_snapshot_date_comes_from_the_export_record():
+    published = {"exported_at": "2026-12-19T23:30:19.000Z"}
+    assert run.export_date(published) == date(2026, 12, 19)

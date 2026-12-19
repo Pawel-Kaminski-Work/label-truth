@@ -32,6 +32,7 @@ def run(
     snapshot_date: date,
     min_products: int,
     state_dir: Path | None = None,
+    export: dict | None = None,
 ) -> dict:
     spark = get_spark()
     started = time.perf_counter()
@@ -64,6 +65,8 @@ def run(
         "source": {
             "name": "Open Food Facts",
             "url": SOURCE_URL,
+            "revision": (export or {}).get("revision"),
+            "exported_at": (export or {}).get("exported_at"),
             "licence": "Open Database License (ODbL) 1.0",
         },
         "numbers": numbers,
@@ -71,6 +74,14 @@ def run(
         "quality": [e.as_dict() for e in expectations],
         "seconds": round(time.perf_counter() - started, 1),
     }
+
+
+def export_date(export: dict) -> date:
+    """The UTC date Open Food Facts published the export, else today (local test files)."""
+    published = export.get("exported_at")
+    if published:
+        return datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(UTC).date()
+    return datetime.now(UTC).date()
 
 
 def history_entry(metrics: dict) -> dict:
@@ -137,8 +148,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--snapshot-date",
         type=date.fromisoformat,
-        default=datetime.now(UTC).date(),
-        help="Date of the Open Food Facts export (default: today, UTC)",
+        help="Date of the Open Food Facts export (default: from the ingest record, else today)",
     )
     parser.add_argument("--min-products", type=int, default=100_000)
     parser.add_argument(
@@ -146,7 +156,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    metrics = run(args.bronze, args.out, args.snapshot_date, args.min_products, args.state)
+    record = Path(args.bronze).with_suffix(".json")
+    export = json.loads(record.read_text(encoding="utf-8")) if record.exists() else {}
+    snapshot_date = args.snapshot_date or export_date(export)
+    metrics = run(args.bronze, args.out, snapshot_date, args.min_products, args.state, export)
     gold_dir = args.out / "gold"
     gold_dir.mkdir(parents=True, exist_ok=True)
     (gold_dir / "metrics.json").write_text(json.dumps(metrics, indent=1), encoding="utf-8")

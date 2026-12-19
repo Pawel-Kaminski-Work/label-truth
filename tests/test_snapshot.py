@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 import duckdb
@@ -65,3 +66,16 @@ def test_snapshot_writes_only_bronze_columns(tmp_path):
         row[0] for row in duckdb.sql(f"DESCRIBE SELECT * FROM '{out.as_posix()}'").fetchall()
     ]
     assert columns == list(snapshot.COLUMNS)
+
+
+def test_main_records_where_the_snapshot_came_from(tmp_path):
+    source = tmp_path / "source.parquet"
+    out = tmp_path / "bronze" / "products.parquet"
+    _write_source(source)
+
+    assert snapshot.main(["--source", str(source), "--countries", "poland", "--out", str(out)]) == 0
+
+    about = json.loads(out.with_suffix(".json").read_text(encoding="utf-8"))
+    assert about["source"] == str(source)
+    assert about["revision"] is None and about["exported_at"] is None
+    assert about["products"] == {"total": 1, "en:poland": 1}

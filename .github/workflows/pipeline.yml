@@ -43,9 +43,18 @@ jobs:
       - name: Fetch the state of earlier runs
         env:
           GH_TOKEN: ${{ github.token }}
+        # Only a missing release means a first run. Any other failure stops the run, so an
+        # empty history can never overwrite the real one.
         run: |
           mkdir -p state
-          gh release download pipeline-state --dir state || echo "No state yet: first run."
+          if view=$(gh release view pipeline-state 2>&1); then
+            gh release download pipeline-state --dir state
+          elif grep -q "release not found" <<< "$view"; then
+            echo "No state yet: first run."
+          else
+            echo "$view" >&2
+            exit 1
+          fi
       - name: Build silver and gold
         run: >-
           python -m label_truth.pipeline.run
