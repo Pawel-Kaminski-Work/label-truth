@@ -1,15 +1,13 @@
 """Take a filtered snapshot of the Open Food Facts product database.
 
-The full export is a single Parquet file of about 8 GB. This module keeps only the
-columns the pipeline needs and only the products sold in the selected countries,
-and writes the result to a local Parquet file: the bronze layer.
+The full export is a single Parquet file of about 8 GB, refreshed daily. This module
+downloads it to a temporary directory, keeps only the columns the pipeline needs and
+only the products sold in the selected countries, and writes the result to a local
+Parquet file: the bronze layer.
 
-Two read methods are supported:
-
-* ``remote`` reads the file over HTTP and fetches only the needed byte ranges;
-* ``download`` copies the whole file to a temporary directory first.
-
-Which one is faster depends on the network, so both are kept and timed.
+Reading the file over HTTP in byte ranges was tried and rejected: the file is split
+into almost 5,000 small row groups, so even a single column takes thousands of
+requests, while a full download takes well under a minute on a GitHub-hosted runner.
 """
 
 from __future__ import annotations
@@ -105,10 +103,6 @@ def take_snapshot(source: str, countries: Iterable[str], out: Path, threads: int
     con = duckdb.connect()
     con.execute(f"SET threads = {int(threads)}")
     con.execute("SET preserve_insertion_order = false")
-    if source.startswith(("http://", "https://")):
-        con.execute("INSTALL httpfs")
-        con.execute("LOAD httpfs")
-        con.execute(f"SET custom_user_agent = {_quote(USER_AGENT)}")
     query = snapshot_sql(source, countries)
     target = _quote(str(out))
     con.execute(f"COPY ({query}) TO {target} (FORMAT parquet, COMPRESSION zstd)")
@@ -141,7 +135,6 @@ def main(argv: list[str] | None = None) -> int:
         help="comma-separated country names, as used by Open Food Facts",
     )
     parser.add_argument("--out", type=Path, default=Path("data/bronze/products.parquet"))
-    parser.add_argument("--method", choices=("remote", "download"), default="remote")
     parser.add_argument("--threads", type=int, default=16)
     args = parser.parse_args(argv)
     countries = args.countries.split(",")
@@ -150,7 +143,7 @@ def main(argv: list[str] | None = None) -> int:
     workdir = None
     source = args.source
     try:
-        if args.method == "download" and source.startswith(("http://", "https://")):
+        if source.startswith(("http://", "https://")):
             workdir = Path(tempfile.mkdtemp())
             source = str(download(source, workdir))
         downloaded = time.monotonic()
@@ -162,7 +155,7 @@ def main(argv: list[str] | None = None) -> int:
 
     size_mb = args.out.stat().st_size / 1e6
     lines = [
-        f"### Bronze snapshot ({args.method})",
+        "### Bronze snapshot",
         "",
         "| Measure | Value |",
         "|---|---|",

@@ -7,11 +7,6 @@ on:
         description: Countries to keep (comma-separated Open Food Facts names)
         default: poland,germany,netherlands
         required: true
-      method:
-        description: How to read the source file
-        type: choice
-        options: [remote, download]
-        default: remote
 
 permissions:
   contents: read
@@ -31,14 +26,12 @@ jobs:
       - name: Take bronze snapshot
         env:
           COUNTRIES: ${{ inputs.countries }}
-          METHOD: ${{ inputs.method }}
         run: >-
           python -m label_truth.ingest.snapshot
           --countries "$COUNTRIES"
-          --method "$METHOD"
           --out data/bronze/products.parquet
       - uses: actions/upload-artifact@v7
         with:
-          name: bronze-products-${{ inputs.method }}
+          name: bronze-products
           path: data/bronze/products.parquet
           retention-days: 7
