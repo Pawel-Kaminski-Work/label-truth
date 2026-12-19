@@ -1,6 +1,9 @@
 name: Pipeline
 
 on:
+  schedule:
+    # The Open Food Facts export on Hugging Face is refreshed by about 11:30 UTC.
+    - cron: "30 12 * * *"
   workflow_dispatch:
     inputs:
       countries:
@@ -8,8 +11,13 @@ on:
         default: poland,germany,netherlands
         required: true
 
+# Writing is needed only to keep the state of runs as assets of the pipeline-state release.
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
 
 jobs:
   run:
@@ -27,13 +35,35 @@ jobs:
       - run: pip install -e ".[spark]"
       - name: Take bronze snapshot
         env:
-          COUNTRIES: ${{ inputs.countries }}
+          COUNTRIES: ${{ inputs.countries || 'poland,germany,netherlands' }}
         run: >-
           python -m label_truth.ingest.snapshot
           --countries "$COUNTRIES"
           --out data/bronze/products.parquet
+      - name: Fetch the state of earlier runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p state
+          gh release download pipeline-state --dir state || echo "No state yet: first run."
       - name: Build silver and gold
-        run: python -m label_truth.pipeline.run --bronze data/bronze/products.parquet --out data
+        run: >-
+          python -m label_truth.pipeline.run
+          --bronze data/bronze/products.parquet --out data --state state
+      - name: Save the state for the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(python -c "import json; print(json.load(open('data/gold/metrics.json'))['snapshot_date'])")
+          tar -czf "findings-$day.tar.gz" -C data/gold findings
+          gh release view pipeline-state > /dev/null 2>&1 ||
+            gh release create pipeline-state --prerelease --title "Pipeline state" \
+              --notes-file .github/pipeline-state-notes.md
+          gh release upload pipeline-state --clobber \
+            "findings-$day.tar.gz" data/gold/history.json data/gold/metrics.json
+          gh release view pipeline-state --json assets --jq '.assets[].name' |
+            grep '^findings-' | sort | head -n -7 |
+            xargs -r -I{} gh release delete-asset pipeline-state {} --yes
       - uses: actions/upload-artifact@v7
         if: always()
         with:

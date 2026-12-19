@@ -1,5 +1,6 @@
 import json
 import os
+import tarfile
 from datetime import date
 
 import pytest
@@ -7,7 +8,7 @@ import pytest
 if not os.environ.get("REQUIRE_SPARK"):
     pytest.importorskip("pyspark")
 
-from label_truth.pipeline import gold, quality, run, silver  # noqa: E402
+from label_truth.pipeline import gold, quality, run, silver, state  # noqa: E402
 
 # The bronze columns silver reads, with the nested shapes of the Open Food Facts export.
 BRONZE_SCHEMA = (
@@ -167,3 +168,68 @@ def test_run_writes_layers_and_metrics(spark, bronze, tmp_path):
     assert status == 1
     failed = [e["name"] for e in metrics["quality"] if not e["passed"]]
     assert failed == ["Fewer than 10% of checked products are flagged"]
+
+
+def test_previous_archive_is_the_newest_from_before_today(tmp_path):
+    for day in ("2026-12-17", "2026-12-18", "2026-12-19"):
+        (tmp_path / f"findings-{day}.tar.gz").write_bytes(b"")
+    (tmp_path / "findings-latest.tar.gz").write_bytes(b"")
+
+    found = state.previous_findings_archive(tmp_path, DAY)
+    assert found == (date(2026, 12, 18), tmp_path / "findings-2026-12-18.tar.gz")
+    assert state.previous_findings_archive(tmp_path, date(2026, 12, 17)) is None
+
+
+def test_history_replaces_a_rerun_of_the_same_day(tmp_path):
+    earlier = [{"snapshot_date": "2026-12-18", "flagged": 1}, {"snapshot_date": "2026-12-19"}]
+    (tmp_path / "history.json").write_text(json.dumps(earlier), encoding="utf-8")
+
+    history = state.updated_history(tmp_path, {"snapshot_date": "2026-12-19", "flagged": 3})
+    assert history == [
+        {"snapshot_date": "2026-12-18", "flagged": 1},
+        {"snapshot_date": "2026-12-19", "flagged": 3},
+    ]
+    assert state.updated_history(None, {"snapshot_date": "x"}) == [{"snapshot_date": "x"}]
+
+
+def test_changes_since_the_previous_run(spark, bronze):
+    checked = gold.checked_products(silver.build_silver(bronze, DAY))
+    before = spark.createDataFrame([("kj",), ("ok",), ("vanished",)], "code string")
+
+    assert state.changes(checked, before, date(2026, 12, 18)) == {
+        "previous_snapshot_date": "2026-12-18",
+        "new": 3,  # sugar, total, satfat
+        "still_flagged": 1,  # kj
+        "fixed": 1,  # ok
+        "no_longer_checked": 1,  # vanished
+    }
+
+
+def test_second_run_compares_with_the_first(bronze, tmp_path):
+    bronze_path = str(tmp_path / "bronze.parquet")
+    bronze.write.parquet(bronze_path)
+    common = ["--bronze", bronze_path, "--min-products", "1"]
+    run.main([*common, "--out", str(tmp_path / "day1"), "--snapshot-date", "2026-12-18"])
+
+    saved = tmp_path / "state"
+    saved.mkdir()
+    with tarfile.open(saved / "findings-2026-12-18.tar.gz", "w:gz") as tar:
+        tar.add(tmp_path / "day1" / "gold" / "findings", arcname="findings")
+    (saved / "history.json").write_bytes((tmp_path / "day1" / "gold" / "history.json").read_bytes())
+
+    out = tmp_path / "day2"
+    run.main([*common, "--out", str(out), "--snapshot-date", "2026-12-19", "--state", str(saved)])
+
+    metrics = json.loads((out / "gold" / "metrics.json").read_text(encoding="utf-8"))
+    assert metrics["since_previous"] == {
+        "previous_snapshot_date": "2026-12-18",
+        "new": 0,
+        "still_flagged": 4,
+        "fixed": 0,
+        "no_longer_checked": 0,
+    }
+    history = json.loads((out / "gold" / "history.json").read_text(encoding="utf-8"))
+    assert [(h["snapshot_date"], h["flagged"], h["new"]) for h in history] == [
+        ("2026-12-18", 4, None),
+        ("2026-12-19", 4, 0),
+    ]

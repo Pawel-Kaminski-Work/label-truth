@@ -2,7 +2,10 @@
 
     python -m label_truth.pipeline.run --bronze data/bronze/products.parquet --out data
 
-Writes data/silver/products, data/gold/findings (Parquet) and data/gold/metrics.json.
+Writes data/silver/products, data/gold/findings (Parquet), data/gold/metrics.json and
+data/gold/history.json. With --state, it also counts what changed since the previous run
+and extends the history kept there (see label_truth.pipeline.state).
+
 The JSON is written even when an expectation fails, so a failed run can be inspected;
 the command then exits with status 1.
 """
@@ -16,14 +19,20 @@ from datetime import UTC, date, datetime
 from pathlib import Path
 
 from label_truth.ingest.snapshot import SOURCE_URL
-from label_truth.pipeline import gold, quality, silver
+from label_truth.pipeline import gold, quality, silver, state
 from label_truth.pipeline.spark import get_spark
 from label_truth.report import write_step_summary
 
 METRICS_SCHEMA = 1
 
 
-def run(bronze_path: str, out: Path, snapshot_date: date, min_products: int) -> dict:
+def run(
+    bronze_path: str,
+    out: Path,
+    snapshot_date: date,
+    min_products: int,
+    state_dir: Path | None = None,
+) -> dict:
     spark = get_spark()
     started = time.perf_counter()
 
@@ -37,6 +46,12 @@ def run(bronze_path: str, out: Path, snapshot_date: date, min_products: int) -> 
     checked = gold.checked_products(products).cache()
     gold.findings(checked).write.mode("overwrite").parquet(str(out / "gold" / "findings"))
     numbers = gold.daily_numbers(products, checked)
+    previous = state.previous_findings_archive(state_dir, snapshot_date) if state_dir else None
+    since_previous = None
+    if previous:
+        previous_date, archive = previous
+        earlier = spark.read.parquet(state.unpack_findings(archive))
+        since_previous = state.changes(checked, earlier, previous_date)
     checked.unpersist()
 
     expectations = quality.silver_expectations(
@@ -52,9 +67,29 @@ def run(bronze_path: str, out: Path, snapshot_date: date, min_products: int) -> 
             "licence": "Open Database License (ODbL) 1.0",
         },
         "numbers": numbers,
+        "since_previous": since_previous,
         "quality": [e.as_dict() for e in expectations],
         "seconds": round(time.perf_counter() - started, 1),
     }
+
+
+def history_entry(metrics: dict) -> dict:
+    n, since = metrics["numbers"], metrics["since_previous"] or {}
+    return {
+        "snapshot_date": metrics["snapshot_date"],
+        **{k: n[k] for k in ("products", "checked", "flagged", "tagged_by_off")},
+        "new": since.get("new"),
+        "fixed": since.get("fixed"),
+    }
+
+
+def changes_line(since: dict | None) -> str:
+    if not since:
+        return "No earlier run to compare with."
+    return (
+        f"Since {since['previous_snapshot_date']}: {since['new']:,} newly flagged, "
+        f"{since['fixed']:,} fixed, {since['no_longer_checked']:,} no longer checked."
+    )
 
 
 def summary_lines(metrics: dict) -> list[str]:
@@ -70,6 +105,8 @@ def summary_lines(metrics: dict) -> list[str]:
         f"| Of those, tagged by Open Food Facts | {n['tagged_by_off']:,} |",
         f"| Of those, with a nutrition photo | {n['flagged_with_photo']:,} |",
         f"| Pipeline time | {metrics['seconds']} s |",
+        "",
+        changes_line(metrics["since_previous"]),
         "",
         "| Check | Flagged | Tagged by Open Food Facts |",
         "|---|---:|---:|",
@@ -104,12 +141,17 @@ def main(argv: list[str] | None = None) -> int:
         help="Date of the Open Food Facts export (default: today, UTC)",
     )
     parser.add_argument("--min-products", type=int, default=100_000)
+    parser.add_argument(
+        "--state", type=Path, help="Folder with the state of earlier runs (may be empty)"
+    )
     args = parser.parse_args(argv)
 
-    metrics = run(args.bronze, args.out, args.snapshot_date, args.min_products)
-    metrics_path = args.out / "gold" / "metrics.json"
-    metrics_path.parent.mkdir(parents=True, exist_ok=True)
-    metrics_path.write_text(json.dumps(metrics, indent=1), encoding="utf-8")
+    metrics = run(args.bronze, args.out, args.snapshot_date, args.min_products, args.state)
+    gold_dir = args.out / "gold"
+    gold_dir.mkdir(parents=True, exist_ok=True)
+    (gold_dir / "metrics.json").write_text(json.dumps(metrics, indent=1), encoding="utf-8")
+    history = state.updated_history(args.state, history_entry(metrics))
+    (gold_dir / "history.json").write_text(json.dumps(history, indent=1), encoding="utf-8")
 
     lines = summary_lines(metrics)
     print("\n".join(lines))
