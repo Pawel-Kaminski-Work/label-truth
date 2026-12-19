@@ -13,7 +13,6 @@ requests, while a full download takes well under a minute on a GitHub-hosted run
 from __future__ import annotations
 
 import argparse
-import os
 import re
 import shutil
 import tempfile
@@ -25,6 +24,7 @@ from pathlib import Path
 import duckdb
 
 from label_truth import __version__
+from label_truth.report import write_step_summary
 
 SOURCE_URL = (
     "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet"
@@ -118,14 +118,6 @@ def take_snapshot(source: str, countries: Iterable[str], out: Path, threads: int
     return counts
 
 
-def _write_step_summary(lines: list[str]) -> None:
-    """Append a Markdown summary when running inside GitHub Actions."""
-    path = os.environ.get("GITHUB_STEP_SUMMARY")
-    if path:
-        with open(path, "a", encoding="utf-8") as summary:
-            summary.write("\n".join(lines) + "\n")
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
     parser.add_argument("--source", default=SOURCE_URL, help="Parquet file path or URL")
@@ -165,7 +157,7 @@ def main(argv: list[str] | None = None) -> int:
         f"| total time | {finished - started:,.0f} s |",
     ]
     print("\n".join(lines))
-    _write_step_summary(lines)
+    write_step_summary(lines)
     return 0
 
 
