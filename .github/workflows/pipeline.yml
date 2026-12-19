@@ -56,9 +56,11 @@ jobs:
             exit 1
           fi
       - name: Build silver and gold
+        id: pipeline
         run: >-
           python -m label_truth.pipeline.run
           --bronze data/bronze/products.parquet --out data --state state
+          --examples site/examples.json
       - name: Save the state for the next run
         env:
           GH_TOKEN: ${{ github.token }}
@@ -69,10 +71,28 @@ jobs:
             gh release create pipeline-state --prerelease --title "Pipeline state" \
               --notes-file .github/pipeline-state-notes.md
           gh release upload pipeline-state --clobber \
-            "findings-$day.tar.gz" data/gold/history.json data/gold/metrics.json
+            "findings-$day.tar.gz" data/gold/history.json data/gold/metrics.json \
+            data/gold/examples.json
           gh release view pipeline-state --json assets --jq '.assets[].name' |
             grep '^findings-' | sort | head -n -7 |
             xargs -r -I{} gh release delete-asset pipeline-state {} --yes
+      - name: Build the page
+        # Also after a failure: the page then shows the last good data and says the run failed.
+        if: always()
+        env:
+          OUTCOME: ${{ steps.pipeline.outcome }}
+        run: |
+          if [ "$OUTCOME" = "success" ]; then
+            python -m label_truth.site.build --data data/gold --out _site
+          else
+            python -m label_truth.site.build --data state --out _site --failed
+          fi
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: site
+          path: _site
+          retention-days: 7
       - uses: actions/upload-artifact@v7
         if: always()
         with:

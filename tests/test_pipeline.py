@@ -238,3 +238,18 @@ def test_second_run_compares_with_the_first(bronze, tmp_path):
 def test_snapshot_date_comes_from_the_export_record():
     published = {"exported_at": "2026-12-19T23:30:19.000Z"}
     assert run.export_date(published) == date(2026, 12, 19)
+
+
+def test_example_entries_carry_the_current_values_and_findings(bronze):
+    products = silver.build_silver(bronze, DAY)
+    found = gold.findings(gold.checked_products(products))
+
+    entries = gold.example_entries(products, found, ["sugar", "ok", "missing"])
+
+    assert [e["code"] for e in entries] == ["sugar", "ok"]
+    sugar, ok = entries
+    assert (sugar["carbohydrates"], sugar["sugars"]) == (21.0, 23.0)
+    assert [(f["check"], f["tagged_by_off"]) for f in sugar["findings"]] == [
+        ("sugars_over_carbohydrates", False)
+    ]
+    assert ok["findings"] == []

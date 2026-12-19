@@ -1,0 +1,55 @@
+[
+ {
+  "code": "4027400148008",
+  "photo": {"key": "nutrition_de", "rev": 10, "width": 400, "height": 381},
+  "marks": [{"x": 63, "y": 56, "w": 36, "h": 7, "kind": "flag"}],
+  "label_values": {},
+  "label": "568 kJ / 134 kcal per 100 g.",
+  "diagnosis": "The kilojoule figure went into the kilocalorie field."
+ },
+ {
+  "code": "5900820005528",
+  "photo": {"key": "nutrition_pl", "rev": 31, "width": 400, "height": 213},
+  "marks": [
+   {"x": 75, "y": 42, "w": 11, "h": 8, "kind": "flag"},
+   {"x": 75, "y": 59, "w": 11, "h": 8, "kind": "flag"}
+  ],
+  "label_values": {"sugars": "0 g"},
+  "label": "0 g of carbohydrate, of which 0 g sugars.",
+  "diagnosis": "The sugars entry is wrong; everything else in the entry matches the label."
+ },
+ {
+  "code": "8076809581318",
+  "photo": {"key": "nutrition_it", "rev": 5, "width": 400, "height": 305},
+  "marks": [
+   {"x": 39, "y": 24, "w": 17, "h": 11, "kind": "flag"},
+   {"x": 39, "y": 41, "w": 17, "h": 6, "kind": "differs"}
+  ],
+  "label_values": {"energy_kcal": "505 kcal", "saturated_fat": "4.6 g"},
+  "label": "2112 kJ / 505 kcal, and 4.6 g of saturated fat.",
+  "diagnosis": "The energy entry has one digit too many. The saturated fat differs as well, and no check can see that: only reading the label can."
+ },
+ {
+  "code": "8052575091541",
+  "photo": {"key": "nutrition_nl", "rev": 48, "width": 400, "height": 289},
+  "marks": [
+   {"x": 61, "y": 24, "w": 25, "h": 8, "kind": "flag"},
+   {"x": 66, "y": 90, "w": 18, "h": 8, "kind": "differs"}
+  ],
+  "label_values": {"energy_kcal": "85 kcal", "salt": "0.08 g"},
+  "label": "360 kJ / 85 kcal, and 0.08 g of salt.",
+  "diagnosis": "The kilojoule figure went into the kilocalorie field. The salt differs as well, which no check can see."
+ },
+ {
+  "code": "5900385012573",
+  "photo": {"key": "nutrition_pl", "rev": 54, "width": 400, "height": 305},
+  "marks": [
+   {"x": 85, "y": 60, "w": 14, "h": 8, "kind": "flag"},
+   {"x": 85, "y": 72, "w": 14, "h": 8, "kind": "flag"},
+   {"x": 68, "y": 22, "w": 31, "h": 8, "kind": "differs"}
+  ],
+  "label_values": {"energy_kcal": "102 kcal", "carbohydrates": "23 g"},
+  "label": "102 kcal and 23 g of carbohydrate, of which 23 g sugars.",
+  "diagnosis": "The carbohydrate and energy in the entry do not match the current label."
+ }
+]

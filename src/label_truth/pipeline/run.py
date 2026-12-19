@@ -3,8 +3,9 @@
     python -m label_truth.pipeline.run --bronze data/bronze/products.parquet --out data
 
 Writes data/silver/products, data/gold/findings (Parquet), data/gold/metrics.json and
-data/gold/history.json. With --state, it also counts what changed since the previous run
-and extends the history kept there (see label_truth.pipeline.state).
+data/gold/history.json. With --examples, it also writes data/gold/examples.json: the
+current entries of the hand-picked example products. With --state, it counts what changed
+since the previous run and extends the history kept there (see label_truth.pipeline.state).
 
 The JSON is written even when an expectation fails, so a failed run can be inspected;
 the command then exits with status 1.
@@ -33,7 +34,8 @@ def run(
     min_products: int,
     state_dir: Path | None = None,
     export: dict | None = None,
-) -> dict:
+    example_codes: list[str] | None = None,
+) -> tuple[dict, list[dict]]:
     spark = get_spark()
     started = time.perf_counter()
 
@@ -45,7 +47,9 @@ def run(
     products = spark.read.parquet(silver_path)
 
     checked = gold.checked_products(products).cache()
-    gold.findings(checked).write.mode("overwrite").parquet(str(out / "gold" / "findings"))
+    found = gold.findings(checked)
+    found.write.mode("overwrite").parquet(str(out / "gold" / "findings"))
+    examples = gold.example_entries(products, found, example_codes or [])
     numbers = gold.daily_numbers(products, checked)
     previous = state.previous_findings_archive(state_dir, snapshot_date) if state_dir else None
     since_previous = None
@@ -58,7 +62,7 @@ def run(
     expectations = quality.silver_expectations(
         bronze_rows, products, min_products
     ) + quality.number_expectations(numbers)
-    return {
+    metrics = {
         "schema": METRICS_SCHEMA,
         "snapshot_date": snapshot_date.isoformat(),
         "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
@@ -74,6 +78,7 @@ def run(
         "quality": [e.as_dict() for e in expectations],
         "seconds": round(time.perf_counter() - started, 1),
     }
+    return metrics, examples
 
 
 def export_date(export: dict) -> date:
@@ -154,17 +159,27 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--state", type=Path, help="Folder with the state of earlier runs (may be empty)"
     )
+    parser.add_argument(
+        "--examples", type=Path, help="JSON list of hand-picked example products ('code' keys)"
+    )
     args = parser.parse_args(argv)
 
     record = Path(args.bronze).with_suffix(".json")
     export = json.loads(record.read_text(encoding="utf-8")) if record.exists() else {}
     snapshot_date = args.snapshot_date or export_date(export)
-    metrics = run(args.bronze, args.out, snapshot_date, args.min_products, args.state, export)
+    codes = []
+    if args.examples:
+        codes = [e["code"] for e in json.loads(args.examples.read_text(encoding="utf-8"))]
+    metrics, examples = run(
+        args.bronze, args.out, snapshot_date, args.min_products, args.state, export, codes
+    )
     gold_dir = args.out / "gold"
     gold_dir.mkdir(parents=True, exist_ok=True)
     (gold_dir / "metrics.json").write_text(json.dumps(metrics, indent=1), encoding="utf-8")
     history = state.updated_history(args.state, history_entry(metrics))
     (gold_dir / "history.json").write_text(json.dumps(history, indent=1), encoding="utf-8")
+    if args.examples:
+        (gold_dir / "examples.json").write_text(json.dumps(examples, indent=1), encoding="utf-8")
 
     lines = summary_lines(metrics)
     print("\n".join(lines))

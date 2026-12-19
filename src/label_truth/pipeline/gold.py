@@ -217,3 +217,43 @@ def daily_numbers(silver: DataFrame, checked: DataFrame) -> dict:
             for r in by_country
         ],
     }
+
+
+EXAMPLE_COLUMNS = (
+    "code",
+    "product_name",
+    "brands",
+    "countries",
+    "energy_kcal",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "fiber",
+    "proteins",
+    "salt",
+)
+
+
+def example_entries(products: DataFrame, found: DataFrame, codes: list[str]) -> list[dict]:
+    """The current entry and its contradictions for each hand-picked example product.
+
+    An example that the checks no longer flag keeps its entry with no findings: it has
+    been corrected in Open Food Facts since it was picked.
+    """
+    wanted = F.col("code").isin(codes)
+    entries = {
+        r["code"]: r.asDict() for r in products.where(wanted).select(*EXAMPLE_COLUMNS).collect()
+    }
+    order = [c.id for c in CHECKS]
+    found_rows = sorted(
+        found.where(wanted).select("code", "check", "value", "expected", "tagged_by_off").collect(),
+        key=lambda r: order.index(r["check"]),
+    )
+    for entry in entries.values():
+        entry["findings"] = []
+    for r in found_rows:
+        entries[r["code"]]["findings"].append(
+            {k: r[k] for k in ("check", "value", "expected", "tagged_by_off")}
+        )
+    return [entries[c] for c in codes if c in entries]
