@@ -4,7 +4,7 @@ import pytest
 
 from label_truth.site import build
 
-STATIC = {"index.html": "<!DOCTYPE html>", "style.css": "", "app.js": ""}
+STATIC = {"index.html": "<!DOCTYPE html>", "style.css": "", "app.js": "", "og.png": ""}
 NOTE = {
     "code": "4027400148008",
     "photo": {"key": "nutrition_de", "rev": 10, "width": 400, "height": 381},
@@ -50,7 +50,13 @@ def test_build_joins_notes_with_current_entries(tmp_path):
     assert latest["run"]["status"] == "succeeded"
     assert latest["metrics"] == {"snapshot_date": "2026-12-19"}
     out = tmp_path / "out"
-    assert sorted(p.name for p in out.iterdir()) == ["app.js", "data", "index.html", "style.css"]
+    assert sorted(p.name for p in out.iterdir()) == [
+        "app.js",
+        "data",
+        "index.html",
+        "og.png",
+        "style.css",
+    ]
     examples = json.loads((out / "data" / "examples.json").read_text(encoding="utf-8"))
     assert [e["code"] for e in examples] == ["4027400148008"]
     assert examples[0]["energy_kcal"] == 568.0

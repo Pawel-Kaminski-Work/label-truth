@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!--
+  Source of og.png, the preview image that LinkedIn and other sites show for the page.
+  Render it at exactly 1200 x 630, for example with a headless Chromium browser:
+    msedge --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=6000 \
+      --screenshot=site/og.png site/og-card.html
+  It holds no daily numbers, so it never goes out of date.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Label Truth preview image</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1200px; height: 630px; overflow: hidden; display: grid; grid-template-columns: 640px 560px; font-family: "Archivo", Arial, sans-serif; color: #000; }
+  .words { background: #fff; padding: 56px 48px 52px 64px; display: flex; flex-direction: column; justify-content: space-between; }
+  .mark { font-weight: 850; font-stretch: 70%; font-size: 34px; }
+  .mark span { background: #ffe14a; padding: 0 .15em; }
+  h1 { margin: 0; font-size: 78px; line-height: 1.02; font-weight: 800; font-stretch: 74%; }
+  p { margin: 0; font-size: 27px; line-height: 1.35; color: #333; max-width: 30ch; text-wrap: balance; }
+  .label { background: #c8361f; display: grid; align-content: center; justify-items: center; padding: 40px; gap: 22px; }
+  .panel { background: #fff; border: 4px solid #000; width: 420px; padding: 18px 22px 10px; }
+  .panel h2 { margin: 0; font-size: 34px; font-weight: 850; font-stretch: 72%; border-bottom: 10px solid #000; padding-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 26px; }
+  th { text-align: right; font-size: 20px; font-weight: 650; padding: 8px 0; border-bottom: 3px solid #000; }
+  th:first-child { text-align: left; }
+  td { padding: 9px 0; border-bottom: 1.5px solid #000; }
+  td:last-child { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: 0; }
+  mark { background: #ffe14a; box-shadow: 0 0 0 3px #000 inset; padding: 2px 10px; }
+  .says { color: #fff; font-size: 27px; font-weight: 700; text-align: center; line-height: 1.3; text-wrap: balance; }
+</style>
+</head>
+<body>
+  <div class="words">
+    <div class="mark">Label <span>Truth</span></div>
+    <h1>Does the product data match the label?</h1>
+    <p>A daily data pipeline that finds Open&nbsp;Food&nbsp;Facts entries whose values contradict each other.</p>
+  </div>
+  <div class="label">
+    <div class="panel">
+      <h2>Entered in the database</h2>
+      <table>
+        <tr><th>Nutrition</th><th>per 100 g</th></tr>
+        <tr><td>Energy</td><td><mark>568 kcal</mark></td></tr>
+        <tr><td>Fat</td><td>0.3 g</td></tr>
+        <tr><td>Carbohydrate</td><td>31.3 g</td></tr>
+        <tr><td>Protein</td><td>0.7 g</td></tr>
+      </table>
+    </div>
+    <div class="says">The label says 568&nbsp;kJ, which is 134&nbsp;kcal.</div>
+  </div>
+</body>
+</html>

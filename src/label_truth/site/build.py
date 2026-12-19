@@ -15,7 +15,7 @@ import shutil
 from datetime import UTC, datetime
 from pathlib import Path
 
-STATIC_FILES = ("index.html", "style.css", "app.js")
+STATIC_FILES = ("index.html", "style.css", "app.js", "og.png")
 PHOTO_HOST = "https://images.openfoodfacts.org/images/products"
 PRODUCT_PAGE = "https://world.openfoodfacts.org/product"
 
