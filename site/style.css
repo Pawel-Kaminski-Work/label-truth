@@ -169,3 +169,7 @@ footer p+p{margin-top:6px}
 .banner svg { color: var(--warn); margin-top: 3px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .fixed-note { font-weight: 650; }
+
+/* The note under a flagged value wraps on narrow screens instead of widening the table. */
+.panel .why { white-space: normal; }
+#since { margin-top: 14px; }

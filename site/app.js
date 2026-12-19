@@ -202,6 +202,8 @@
     setChip('warn', 'alert', 'No data');
     $('updated').textContent = 'The latest numbers could not be loaded.';
     for (const id of ['f-checked', 'f-flagged', 'f-tagged']) $(id).textContent = '–';
+    $('f-checked-t').textContent = 'products checked';
+    $('f-flagged-t').textContent = 'entries contradict themselves';
     $('since').textContent = '';
     for (const id of ['product', 'checks', 'runs']) $(id).hidden = true;
   }
