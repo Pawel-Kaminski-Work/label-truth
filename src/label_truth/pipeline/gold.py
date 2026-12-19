@@ -40,13 +40,16 @@ def kcal_from_nutrients() -> Column:
 
 
 def grams_total() -> Column:
-    return (
+    """Grams per 100 g, rounded to a milligram so that entries adding up to exactly
+    105 g are not flagged by floating-point noise."""
+    total = (
         F.col("fat")
         + F.col("carbohydrates")
         + F.col("proteins")
         + zero_if_null("salt")
         + zero_if_null("fiber")
     )
+    return F.round(total, 3)
 
 
 @dataclass(frozen=True)

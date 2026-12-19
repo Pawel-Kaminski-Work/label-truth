@@ -58,6 +58,8 @@ PRODUCTS = [
     # 60 + 40 + 10 = 110 g in 100 g; the energy itself matches.
     product("total", macros(740, 60, 40, 10), countries=("en:netherlands",)),
     product("satfat", macros(285, 5, 50, 10, **{"saturated-fat": 7})),
+    # Exactly 105 g once the 32-bit floats of the export are read as entered.
+    product("edge", macros(420, 0.1, 60.7, 44.2)),
     # Not checked: alcohol adds energy, and an entry without protein is incomplete.
     product("alcohol", macros(500, 0, 1, 0, alcohol=12)),
     product("partial", {"energy-kcal": 100, "fat": 1, "carbohydrates": 20}),
@@ -81,7 +83,7 @@ def test_silver_flattens_nutrients_names_countries_and_photo(spark):
     assert out["product_name"] == "Polish name"
     assert out["countries"] == ["DE", "PL"]
     assert (out["nutrition_image_key"], out["nutrition_image_rev"]) == ("nutrition_pl", 5)
-    assert out["fat"] == pytest.approx(1.5)
+    assert out["fat"] == 1.5
     assert out["proteins"] is None
     assert out["off_error_tags"] == []
     assert out["snapshot_date"] == DAY
@@ -107,15 +109,22 @@ def test_checks_find_each_contradiction_and_match_only_the_same_off_tag(bronze):
     assert found[("kj", "energy")]["expected"] == pytest.approx(4 * 31.3 + 4 * 0.7 + 9 * 0.3)
     assert found[("kj", "energy")]["tagged_by_off"] is True
     assert found[("sugar", "sugars_over_carbohydrates")]["tagged_by_off"] is False
-    assert {r["code"] for r in checked.collect()} == {"ok", "kj", "sugar", "total", "satfat"}
+    assert {r["code"] for r in checked.collect()} == {
+        "ok",
+        "kj",
+        "sugar",
+        "total",
+        "satfat",
+        "edge",
+    }
 
 
 def test_daily_numbers(bronze):
     products = silver.build_silver(bronze, DAY)
     numbers = gold.daily_numbers(products, gold.checked_products(products))
 
-    assert numbers["products"] == 7
-    assert numbers["checked"] == 5
+    assert numbers["products"] == 8
+    assert numbers["checked"] == 6
     assert numbers["flagged"] == 4
     assert numbers["tagged_by_off"] == 1
     by_check = {c["id"]: (c["flagged"], c["tagged_by_off"]) for c in numbers["checks"]}
@@ -128,7 +137,7 @@ def test_daily_numbers(bronze):
     assert numbers["countries"] == [
         {"country": "DE", "products": 1, "checked": 1, "flagged": 1, "tagged_by_off": 1},
         {"country": "NL", "products": 1, "checked": 1, "flagged": 1, "tagged_by_off": 0},
-        {"country": "PL", "products": 5, "checked": 3, "flagged": 2, "tagged_by_off": 0},
+        {"country": "PL", "products": 6, "checked": 4, "flagged": 2, "tagged_by_off": 0},
     ]
 
 

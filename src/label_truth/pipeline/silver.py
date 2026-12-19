@@ -32,7 +32,9 @@ COUNTRIES = {"en:poland": "PL", "en:germany": "DE", "en:netherlands": "NL"}
 def per_100g(name: str) -> Column:
     """The per-100 g value of one nutrient, or null when the entry does not have it."""
     match = F.filter("nutriments", lambda n: n["name"] == F.lit(name))
-    return F.get(match, 0)["100g"].cast("double")
+    # The export stores 32-bit floats. Going through their shortest decimal text keeps an
+    # entered 0.3 as 0.3, where a direct cast to double would give 0.30000001192092896.
+    return F.get(match, 0)["100g"].cast("string").cast("double")
 
 
 def product_name() -> Column:
