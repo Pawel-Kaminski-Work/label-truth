@@ -1,0 +1,44 @@
+name: Ingest snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: Countries to keep (comma-separated Open Food Facts names)
+        default: poland,germany,netherlands
+        required: true
+      method:
+        description: How to read the source file
+        type: choice
+        options: [remote, download]
+        default: remote
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - name: Disk space before
+        run: df -h / "$RUNNER_TEMP"
+      - name: Take bronze snapshot
+        env:
+          COUNTRIES: ${{ inputs.countries }}
+          METHOD: ${{ inputs.method }}
+        run: >-
+          python -m label_truth.ingest.snapshot
+          --countries "$COUNTRIES"
+          --method "$METHOD"
+          --out data/bronze/products.parquet
+      - uses: actions/upload-artifact@v7
+        with:
+          name: bronze-products-${{ inputs.method }}
+          path: data/bronze/products.parquet
+          retention-days: 7
