@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Data is downloaded at run time and never committed
+data/
+*.parquet
+*.jsonl.gz
+*.json.gz
+*.csv.gz
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Power BI: commit the PBIP project, not binaries or local caches
+*.pbix
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
