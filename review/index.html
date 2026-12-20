@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Label Truth review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header class="bar">
+  <span class="mark">Label <span>Truth</span> review</span>
+  <p id="progress" aria-live="polite">Loading the sample</p>
+  <button id="download" type="button">Download verdicts</button>
+</header>
+
+<main id="work" hidden>
+  <section class="entry" aria-labelledby="p-name">
+    <p class="code"><a id="p-link" target="_blank" rel="noopener">Open Food Facts page</a></p>
+    <h1 id="p-name">Product</h1>
+    <p id="p-brand" class="brand"></p>
+    <table>
+      <caption>Entered in Open Food Facts, per 100 g. Click a value that differs from the label.</caption>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="verdicts" role="group" aria-label="Verdict">
+      <button type="button" data-verdict="error"><kbd>1</kbd>Error</button>
+      <button type="button" data-verdict="match"><kbd>2</kbd>Matches</button>
+      <button type="button" data-verdict="unsure"><kbd>3</kbd>Can't tell</button>
+    </div>
+    <p class="nav">
+      <button id="back" type="button"><kbd>Backspace</kbd>Back</button>
+      <button id="zoom" type="button" aria-pressed="false"><kbd>Z</kbd>Full size</button>
+    </p>
+    <p class="rule"><b>Error:</b> at least one value differs from the label by more than the label's rounding. A value the label does not show is not an error. <b>Can't tell:</b> no readable label, or the label of another version of the product.</p>
+  </section>
+  <figure class="photo">
+    <div class="frame" id="frame" tabindex="0" aria-label="Label photo, scrollable">
+      <img id="photo" alt="Nutrition label photo of the product">
+    </div>
+    <figcaption>Label photo: Open Food Facts contributors, CC BY-SA 3.0</figcaption>
+  </figure>
+</main>
+
+<section id="done" class="done" hidden>
+  <h1>All products reviewed</h1>
+  <p id="done-text"></p>
+  <p><button id="download2" type="button">Download verdicts</button></p>
+</section>
+
+<p id="error" class="error" role="alert" hidden></p>
+
+<script src="stage2-sample.js"></script>
+<script src="review.js"></script>
+</body>
+</html>

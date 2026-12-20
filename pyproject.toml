@@ -17,6 +17,8 @@ dependencies = ["duckdb>=1.1"]
 dev = ["pytest>=8", "ruff>=0.6"]
 # Databricks provides its own Spark; install this extra everywhere else.
 spark = ["pyspark>=4.0"]
+# Stage 2: the model that flags implausible values.
+ml = ["numpy>=2.1", "pandas>=2.2.3", "scikit-learn>=1.6"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/label_truth"]

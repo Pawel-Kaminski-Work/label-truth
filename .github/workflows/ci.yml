@@ -20,12 +20,13 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - run: pip install -e ".[dev,spark]"
+      - run: pip install -e ".[dev,spark,ml]"
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest
         env:
           REQUIRE_SPARK: "1"
+          REQUIRE_ML: "1"
 
   secrets:
     runs-on: ubuntu-latest

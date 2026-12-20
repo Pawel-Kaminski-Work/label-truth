@@ -10,20 +10,7 @@ from datetime import date
 from pyspark.sql import Column, DataFrame
 from pyspark.sql import functions as F
 
-# Silver column -> Open Food Facts nutrient name.
-NUTRIENTS = {
-    "energy_kcal": "energy-kcal",
-    "energy_kj": "energy-kj",
-    "fat": "fat",
-    "saturated_fat": "saturated-fat",
-    "carbohydrates": "carbohydrates",
-    "sugars": "sugars",
-    "fiber": "fiber",
-    "proteins": "proteins",
-    "salt": "salt",
-    "alcohol": "alcohol",
-    "polyols": "polyols",
-}
+from label_truth.nutrients import NUTRIENTS
 
 # Open Food Facts country tag -> ISO 3166 code, for the countries this project tracks.
 COUNTRIES = {"en:poland": "PL", "en:germany": "DE", "en:netherlands": "NL"}

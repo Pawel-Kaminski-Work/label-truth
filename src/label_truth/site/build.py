@@ -28,7 +28,7 @@ def product_path(code: str) -> str:
     return f"{code[:3]}/{code[3:6]}/{code[6:9]}/{code[9:]}"
 
 
-def photo_url(code: str, key: str, rev: int, size: int = 400) -> str:
+def photo_url(code: str, key: str, rev: int, size: int | str = 400) -> str:
     return f"{PHOTO_HOST}/{product_path(code)}/{key}.{rev}.{size}.jpg"
 
 
