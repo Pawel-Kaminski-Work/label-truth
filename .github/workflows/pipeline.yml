@@ -99,3 +99,10 @@ jobs:
           name: gold
           path: data/gold
           retention-days: 7
+      # Kept briefly, for working on the model away from the runner.
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: bronze
+          path: data/bronze
+          retention-days: 3

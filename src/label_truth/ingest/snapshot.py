@@ -43,6 +43,9 @@ COLUMNS = (
     "lang",
     "quantity",
     "categories_tags",
+    # The category Open Food Facts itself compares the product with, and its food groups.
+    "compared_to_category",
+    "food_groups_tags",
     "countries_tags",
     "nutrition_data_per",
     "no_nutrition_data",
