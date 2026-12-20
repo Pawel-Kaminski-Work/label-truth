@@ -38,7 +38,6 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margi
 .fig+.fig{padding-left:18px;border-left:1px solid var(--rule)}
 .figs b{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:800;font-stretch:72%;line-height:1}
 .fig.key b{background:var(--marker);color:#000;justify-self:start;padding:2px 8px 0;margin-left:-8px}
-.fig.later b{font-size:clamp(1.4rem,2.6vw,1.8rem);color:var(--mute);font-stretch:80%;padding-top:.4em}
 .fig span{color:var(--mute);font-size:.95rem;line-height:1.35}
 #since{font-size:.95rem;color:var(--mute)}
 .sample{display:inline-block;font-size:.8rem;font-weight:700;padding:1px 8px;border-radius:4px;background:var(--soft);color:var(--ink);margin-left:6px;vertical-align:.1em}
@@ -113,9 +112,6 @@ table.log{border-collapse:collapse;width:100%;font-size:.95rem}
 
 
 /* coming next */
-.next .grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.later-box{border:2px dashed var(--mute);border-radius:6px;padding:20px;display:grid;gap:8px;min-height:180px;align-content:start}
-.later-box .when{font-weight:750;display:inline-flex;gap:6px;align-items:center}
 
 /* how it works */
 .steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
@@ -132,7 +128,7 @@ footer p+p{margin-top:6px}
 
 
 @media (max-width:900px){
-  .case-grid,.grid2,.runs .grid2,.next .grid2,.intro{grid-template-columns:minmax(0,1fr)}
+  .case-grid,.grid2,.runs .grid2,.intro{grid-template-columns:minmax(0,1fr)}
   .verdict{grid-template-columns:minmax(0,1fr)}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   footer .wrap{grid-template-columns:minmax(0,1fr)}

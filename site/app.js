@@ -50,6 +50,7 @@
     $('f-flagged').textContent = fmt(n.flagged);
     $('f-flagged-t').textContent = `entries contradict themselves, ${(n.flagged / n.checked * 100).toFixed(1)}%`;
     $('f-tagged').textContent = fmt(n.tagged_by_off);
+    $('f-untagged').textContent = fmt(n.flagged - n.tagged_by_off);
 
     const s = m.since_previous;
     $('since').textContent = !s
@@ -201,7 +202,7 @@
     $('errorbar').hidden = false;
     setChip('warn', 'alert', 'No data');
     $('updated').textContent = 'The latest numbers could not be loaded.';
-    for (const id of ['f-checked', 'f-flagged', 'f-tagged']) $(id).textContent = '–';
+    for (const id of ['f-checked', 'f-flagged', 'f-tagged', 'f-untagged']) $(id).textContent = '–';
     $('f-checked-t').textContent = 'products checked';
     $('f-flagged-t').textContent = 'entries contradict themselves';
     $('since').textContent = '';
