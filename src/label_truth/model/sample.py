@@ -28,7 +28,7 @@ from label_truth.model import implausible
 from label_truth.model.frame import checked_frame
 from label_truth.site.build import PRODUCT_PAGE, photo_url
 
-SIZES = {"rules_untagged": 30, "rules_tagged": 10, "model": 30, "median": 30}
+SIZES = {"rules_untagged": 30, "rules_tagged": 30, "model": 30, "median": 30}
 SEED = 20261220
 SHOWN = (
     "energy_kcal",
@@ -69,11 +69,15 @@ def lists(frame: pd.DataFrame) -> dict[str, pd.Series]:
 def draw(
     frame: pd.DataFrame, members: dict[str, pd.Series], sizes: dict[str, int], seed: int
 ) -> dict[str, list[str]]:
-    """A random draw from each list, among products with a nutrition photo."""
-    rng = np.random.default_rng(seed)
+    """A random draw from each list, among products with a nutrition photo.
+
+    Each list draws from its own random stream, so changing one list's size leaves the
+    others' draws as they were.
+    """
     with_photo = frame["img_key"].notna()
     drawn = {}
     for name, size in sizes.items():
+        rng = np.random.default_rng([seed, *name.encode()])
         pool = frame.loc[members[name] & with_photo, "code"].to_numpy()
         drawn[name] = sorted(rng.choice(pool, size=min(size, len(pool)), replace=False))
     return drawn

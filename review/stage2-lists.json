@@ -26,124 +26,163 @@
  },
  "sample_sizes": {
   "rules_untagged": 30,
-  "rules_tagged": 10,
+  "rules_tagged": 30,
   "model": 30,
   "median": 30
  },
  "drawn": {
   "rules_untagged": [
-   "0046000288765",
-   "0612322030292",
-   "0635322082207",
-   "0877693004499",
-   "20019907",
-   "2397796002737",
-   "4008071044424",
-   "4008463221112",
-   "4047247548878",
-   "4061458016063",
+   "0030000656204",
+   "20759568",
+   "4000405001479",
+   "4000539319709",
+   "4002627401785",
+   "40158938",
+   "4056489036746",
+   "4058172227905",
+   "4058700818704",
+   "4061461831295",
    "4063367049217",
-   "4104720022284",
-   "4260044262499",
-   "4260390240967",
-   "4260426834535",
-   "4260715298192",
-   "4305615810430",
-   "4337182269694",
-   "4337256492652",
-   "4690228116193",
-   "5203937022977",
-   "5902709121015",
-   "5906827017830",
-   "7613413138494",
-   "8033488192181",
-   "8710398159335",
-   "8713445040259",
-   "8719214811198",
-   "8719831551279",
-   "9010158016939"
+   "42381402",
+   "4260175671658",
+   "4260363488372",
+   "4316268627375",
+   "4316268671941",
+   "5010477363596",
+   "5901044019667",
+   "5906716208103",
+   "6052018198563",
+   "6927028302074",
+   "7340131600421",
+   "7610148308895",
+   "76106897",
+   "8000070026940",
+   "8337785515613",
+   "8410770220003",
+   "8690816982861",
+   "8714266000026",
+   "8801052732343"
   ],
   "rules_tagged": [
-   "0076397105116",
-   "20113575",
-   "4013595126952",
-   "4099200013831",
-   "4251105509608",
-   "4260057141156",
-   "4260619280026",
-   "4260634275014",
-   "4337185500275",
-   "7613038641539"
+   "00016750",
+   "340435090218891674",
+   "4003505758007",
+   "4008401579763",
+   "4009077020719",
+   "4009900397988",
+   "4022652240166",
+   "4026939000344",
+   "4063367005985",
+   "4066447124132",
+   "42489825",
+   "4260353178641",
+   "4260434440261",
+   "4262420250380",
+   "4337185460319",
+   "5061062523406",
+   "5410673006677",
+   "5908219994774",
+   "7061318089234",
+   "7613356490352",
+   "8008440212061",
+   "8032715242460",
+   "80473862",
+   "8055002338165",
+   "8691588084517",
+   "8710759022407",
+   "8718868826534",
+   "8722800888368",
+   "8917572577187",
+   "90171703"
   ],
   "model": [
-   "0074410059552",
-   "0870096001461",
-   "20164799",
-   "20333485",
-   "2202114007830",
-   "39393197",
-   "4000521823207",
-   "4001716087626",
-   "4058172487392",
-   "4061458102681",
-   "4061463620309",
-   "4068706954627",
-   "4088500616279",
-   "4311501688885",
-   "4311596068432",
-   "4337182000006",
-   "4589862270906",
-   "4606068931926",
-   "5900334028600",
-   "6926307599624",
-   "7610029211597",
-   "8006165400114",
-   "8713751006055",
-   "8713800111464",
-   "8718503380704",
-   "8718907625494",
-   "8720299565388",
-   "8850545211223",
-   "8904004402162",
-   "9100000045818"
+   "0017400105051",
+   "0040000473671",
+   "0900614603560",
+   "20190330",
+   "20266592",
+   "20524098",
+   "20768188",
+   "2656000005620",
+   "2718765003126",
+   "4005249003115",
+   "4009932003215",
+   "4014400919370",
+   "4018462172001",
+   "4041256000235",
+   "4045198831926",
+   "4056489427360",
+   "4066447433555",
+   "4099200018935",
+   "4099200022918",
+   "4337256968317",
+   "4820219970309",
+   "6297000670331",
+   "6952998421852",
+   "7610271623346",
+   "7613036290043",
+   "8716200123426",
+   "8852633333503",
+   "8858135051013",
+   "9006507004689",
+   "9017100001494"
   ],
   "median": [
-   "00000010",
-   "0093856993190",
-   "2110085004256",
-   "21223037",
-   "3045320505443",
-   "3184340001464",
-   "4000503180007",
-   "4008671064105",
-   "4048132003359",
-   "4052700091570",
-   "4100060035373",
-   "4100250006701",
-   "4260213392712",
-   "4260644048431",
-   "4313042737046",
-   "4316268628273",
-   "4335619161832",
-   "4337256121217",
-   "4337256292344",
-   "4337256740319",
-   "5000112547702",
-   "5000112548389",
-   "5201704002764",
-   "5901669444233",
-   "6923424300928",
-   "7613404181263",
-   "8002670382082",
-   "8713576100235",
-   "8718907077521",
-   "96130780"
+   "20244347",
+   "20377793",
+   "20996123",
+   "21646027",
+   "22117359",
+   "2250044004597",
+   "3487400005328",
+   "4000140711947",
+   "4000417060105",
+   "4006040033424",
+   "4007656056005",
+   "4023900545361",
+   "4046746638950",
+   "4051900003208",
+   "4061458056991",
+   "4061462540707",
+   "4063367224768",
+   "4104420034624",
+   "4260160790234",
+   "4260710351762",
+   "4306188398387",
+   "4311501670170",
+   "4316268701891",
+   "4335619260801",
+   "4337185470509",
+   "8710871300285",
+   "8718452273461",
+   "8718868063366",
+   "8719326493473",
+   "9001810011607"
   ]
  },
  "products": {
-  "00000010": {
+  "00016750": {
    "in_lists": [
-    "median"
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.989628,
+    "expected": 32.432
+   },
+   "median": null
+  },
+  "0017400105051": {
+   "in_lists": [
+    "model"
    ],
    "rules": {
     "energy": false,
@@ -152,64 +191,67 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:pound-cake",
+   "category": "en:rices",
    "model": {
-    "value": "carbohydrates",
-    "score": 0.965027,
-    "expected": 19.322
+    "value": "salt",
+    "score": 0.997931,
+    "expected": 0.002
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.96625,
+    "category_median": 0.01
+   }
+  },
+  "0030000656204": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:syrups",
+   "model": {
+    "value": "salt",
+    "score": 0.944995,
+    "expected": -0.001
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.95716,
+    "category_median": 255.0
+   }
+  },
+  "0040000473671": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:bonbons",
+   "model": {
+    "value": "proteins",
+    "score": 0.996851,
+    "expected": 2.957
    },
    "median": {
     "value": "proteins",
-    "score": 0.996029,
+    "score": 0.984919,
     "category_median": 5.4
    }
   },
-  "0046000288765": {
+  "0900614603560": {
    "in_lists": [
     "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": false,
-    "total": true,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:condiments",
-   "model": {
-    "value": "salt",
-    "score": 0.999827,
-    "expected": -0.007
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.95654,
-    "category_median": 210.0
-   }
-  },
-  "0074410059552": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": false,
-    "total": true,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "saturated_fat",
-    "score": 0.998996,
-    "expected": 5.503
-   },
-   "median": null
-  },
-  "0076397105116": {
-   "in_lists": [
     "rules_tagged"
    ],
    "rules": {
@@ -219,45 +261,16 @@
     "saturated": false
    },
    "rules_tagged": true,
-   "category": "en:pickled-vegetables",
+   "category": null,
    "model": {
     "value": "kcal",
-    "score": 0.988972,
-    "expected": 14.234
+    "score": 0.998751,
+    "expected": 191.434
    },
-   "median": {
-    "value": "sugars",
-    "score": 0.962659,
-    "category_median": 6.3
-   }
+   "median": null
   },
-  "0093856993190": {
+  "20190330": {
    "in_lists": [
-    "median",
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": "en:canned-fruits",
-   "model": {
-    "value": "kcal",
-    "score": 0.993653,
-    "expected": 29.807
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.994919,
-    "category_median": 14.0
-   }
-  },
-  "0612322030292": {
-   "in_lists": [
-    "median",
     "model",
     "rules_untagged"
    ],
@@ -268,38 +281,43 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:cereal-bars",
+   "category": "en:energy-drinks",
    "model": {
     "value": "kcal",
-    "score": 0.998769,
-    "expected": 458.962
+    "score": 0.996035,
+    "expected": 1.4
    },
    "median": {
-    "value": "kcal",
-    "score": 0.99866,
-    "category_median": 413.0
+    "value": "sugars",
+    "score": 0.905684,
+    "category_median": 4.299
    }
   },
-  "0635322082207": {
+  "20244347": {
    "in_lists": [
-    "rules_untagged"
+    "median",
+    "model"
    ],
    "rules": {
     "energy": false,
-    "total": true,
+    "total": false,
     "sugars": false,
     "saturated": false
    },
    "rules_tagged": false,
-   "category": null,
+   "category": "en:butters",
    "model": {
     "value": "saturated_fat",
-    "score": 0.991192,
-    "expected": 0.5
+    "score": 0.999993,
+    "expected": 54.269
    },
-   "median": null
+   "median": {
+    "value": "saturated_fat",
+    "score": 0.999977,
+    "category_median": 54.0
+   }
   },
-  "0870096001461": {
+  "20266592": {
    "in_lists": [
     "model"
    ],
@@ -312,13 +330,59 @@
    "rules_tagged": false,
    "category": null,
    "model": {
-    "value": "sugars",
-    "score": 0.999853,
-    "expected": 74.791
+    "value": "proteins",
+    "score": 0.997734,
+    "expected": 4.023
    },
    "median": null
   },
-  "0877693004499": {
+  "20377793": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:sweetened-beverages",
+   "model": {
+    "value": "kcal",
+    "score": 0.932841,
+    "expected": 67.465
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.997398,
+    "category_median": 0.0
+   }
+  },
+  "20524098": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:cut",
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.999465,
+    "expected": 8.639
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.975025,
+    "category_median": 0.9
+   }
+  },
+  "20759568": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -329,19 +393,537 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:mueslis",
+   "category": "en:nuts",
    "model": {
-    "value": "kcal",
-    "score": 0.850209,
-    "expected": 503.914
+    "value": "saturated_fat",
+    "score": 0.920779,
+    "expected": 7.103
    },
    "median": {
-    "value": "fat",
-    "score": 0.802041,
-    "category_median": 13.05
+    "value": "sugars",
+    "score": 0.962505,
+    "category_median": 4.6
    }
   },
-  "20019907": {
+  "20768188": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:jams",
+   "model": {
+    "value": "salt",
+    "score": 0.998407,
+    "expected": 0.017
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.971352,
+    "category_median": 0.02
+   }
+  },
+  "20996123": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:extruded-flakes",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.986364,
+    "expected": 29.548
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.996652,
+    "category_median": 68.0
+   }
+  },
+  "21646027": {
+   "in_lists": [
+    "median",
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": true,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:parmigiano-reggiano",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.998355,
+    "expected": 5.014
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.997997,
+    "category_median": 0.0
+   }
+  },
+  "22117359": {
+   "in_lists": [
+    "median",
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:nuts",
+   "model": {
+    "value": "proteins",
+    "score": 0.999639,
+    "expected": 15.682
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.995303,
+    "category_median": 17.0
+   }
+  },
+  "2250044004597": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:mackerel-fillets",
+   "model": {
+    "value": "sugars",
+    "score": 0.672602,
+    "expected": 0.893
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.994343,
+    "category_median": 0.0
+   }
+  },
+  "2656000005620": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.999429,
+    "expected": 0.004
+   },
+   "median": null
+  },
+  "2718765003126": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "proteins",
+    "score": 0.999046,
+    "expected": 7.832
+   },
+   "median": null
+  },
+  "340435090218891674": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "salt",
+    "score": 0.966727,
+    "expected": 0.565
+   },
+   "median": null
+  },
+  "3487400005328": {
+   "in_lists": [
+    "median",
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:rices",
+   "model": {
+    "value": "proteins",
+    "score": 0.999542,
+    "expected": 15.342
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.999023,
+    "category_median": 76.0
+   }
+  },
+  "4000140711947": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:sweetened-beverages",
+   "model": {
+    "value": "kcal",
+    "score": 0.830869,
+    "expected": 0.88
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.993005,
+    "category_median": 8.6
+   }
+  },
+  "4000405001479": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:vegetarian-nuggets",
+   "model": {
+    "value": "proteins",
+    "score": 0.991942,
+    "expected": 14.456
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.974735,
+    "category_median": 11.247
+   }
+  },
+  "4000417060105": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:candy-chocolate-bars",
+   "model": {
+    "value": "sugars",
+    "score": 0.978132,
+    "expected": 51.046
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.99175,
+    "category_median": 47.0
+   }
+  },
+  "4000539319709": {
+   "in_lists": [
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:bonbons",
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.995925,
+    "expected": 18.315
+   },
+   "median": {
+    "value": "saturated_fat",
+    "score": 0.972673,
+    "category_median": 16.0
+   }
+  },
+  "4002627401785": {
+   "in_lists": [
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.996883,
+    "expected": 7.089
+   },
+   "median": null
+  },
+  "4003505758007": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "fat",
+    "score": 0.995831,
+    "expected": 32.646
+   },
+   "median": null
+  },
+  "4005249003115": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "fat",
+    "score": 0.998245,
+    "expected": 0.463
+   },
+   "median": null
+  },
+  "4006040033424": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:blueberries",
+   "model": {
+    "value": "fat",
+    "score": 0.89094,
+    "expected": 0.45
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.995884,
+    "category_median": 57.7
+   }
+  },
+  "4007656056005": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:diet-sodas",
+   "model": {
+    "value": "kcal",
+    "score": 0.902391,
+    "expected": 13.534
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.997269,
+    "category_median": 0.0
+   }
+  },
+  "4008401579763": {
+   "in_lists": [
+    "median",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:sausages",
+   "model": {
+    "value": "salt",
+    "score": 0.990668,
+    "expected": 2.1
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.997524,
+    "category_median": 2.1
+   }
+  },
+  "4009077020719": {
+   "in_lists": [
+    "median",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:candies",
+   "model": {
+    "value": "sugars",
+    "score": 0.893994,
+    "expected": 0.083
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.992258,
+    "category_median": 60.0
+   }
+  },
+  "4009900397988": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "sugars",
+    "score": 0.998484,
+    "expected": 15.442
+   },
+   "median": null
+  },
+  "4009932003215": {
+   "in_lists": [
+    "median",
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:animal-fats",
+   "model": {
+    "value": "kcal",
+    "score": 0.99892,
+    "expected": 26.929
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.999994,
+    "category_median": 848.999
+   }
+  },
+  "4014400919370": {
+   "in_lists": [
+    "median",
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:candies",
+   "model": {
+    "value": "sugars",
+    "score": 0.997358,
+    "expected": 55.909
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.992258,
+    "category_median": 60.0
+   }
+  },
+  "40158938": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -355,464 +937,16 @@
    "category": "en:fruit-juices",
    "model": {
     "value": "kcal",
-    "score": 0.987855,
-    "expected": 12.881
+    "score": 0.992884,
+    "expected": 10.04
    },
    "median": {
     "value": "carbohydrates",
-    "score": 0.969438,
+    "score": 0.989573,
     "category_median": 10.0
    }
   },
-  "20113575": {
-   "in_lists": [
-    "model",
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": "en:Groceries",
-   "model": {
-    "value": "kcal",
-    "score": 0.997021,
-    "expected": 2.77
-   },
-   "median": {
-    "value": "salt",
-    "score": 0.967946,
-    "category_median": 1.4
-   }
-  },
-  "20164799": {
-   "in_lists": [
-    "median",
-    "model",
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": "en:spring-waters",
-   "model": {
-    "value": "kcal",
-    "score": 0.998528,
-    "expected": 448.108
-   },
-   "median": {
-    "value": "saturated_fat",
-    "score": 0.999927,
-    "category_median": 0.0
-   }
-  },
-  "20333485": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:groceries",
-   "model": {
-    "value": "saturated_fat",
-    "score": 0.996053,
-    "expected": 2.037
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.54707,
-    "category_median": 1.9
-   }
-  },
-  "2110085004256": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:cheeses-from-switzerland",
-   "model": {
-    "value": "salt",
-    "score": 0.941635,
-    "expected": 1.569
-   },
-   "median": {
-    "value": "salt",
-    "score": 0.992669,
-    "category_median": 1.5
-   }
-  },
-  "21223037": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:salmon-fillets",
-   "model": {
-    "value": "salt",
-    "score": 0.900834,
-    "expected": 0.287
-   },
-   "median": {
-    "value": "carbohydrates",
-    "score": 0.996216,
-    "category_median": 0.0
-   }
-  },
-  "2202114007830": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "salt",
-    "score": 0.995869,
-    "expected": 1.609
-   },
-   "median": null
-  },
-  "2397796002737": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": false,
-    "total": true,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "salt",
-    "score": 0.976147,
-    "expected": 1.91
-   },
-   "median": null
-  },
-  "3045320505443": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "fr:pates-a-tartiner",
-   "model": {
-    "value": "salt",
-    "score": 0.785875,
-    "expected": 0.194
-   },
-   "median": {
-    "value": "fat",
-    "score": 0.992254,
-    "category_median": 37.0
-   }
-  },
-  "3184340001464": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:breads",
-   "model": {
-    "value": "salt",
-    "score": 0.975675,
-    "expected": 0.993
-   },
-   "median": {
-    "value": "salt",
-    "score": 0.993674,
-    "category_median": 1.1
-   }
-  },
-  "39393197": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "sugars",
-    "score": 0.997331,
-    "expected": 9.15
-   },
-   "median": null
-  },
-  "4000503180007": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:german-sausages",
-   "model": {
-    "value": "proteins",
-    "score": 0.998374,
-    "expected": 11.59
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.99876,
-    "category_median": 13.0
-   }
-  },
-  "4000521823207": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:dairy-desserts",
-   "model": {
-    "value": "sugars",
-    "score": 0.997861,
-    "expected": 11.283
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.99021,
-    "category_median": 11.5
-   }
-  },
-  "4001716087626": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:christmas-foods-and-drinks",
-   "model": {
-    "value": "sugars",
-    "score": 0.997268,
-    "expected": 8.872
-   },
-   "median": {
-    "value": "fat",
-    "score": 0.999025,
-    "category_median": 29.848
-   }
-  },
-  "4008071044424": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:herbal-teas",
-   "model": {
-    "value": "kcal",
-    "score": 0.996271,
-    "expected": 8.566
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.956976,
-    "category_median": 0.0
-   }
-  },
-  "4008463221112": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "kcal",
-    "score": 0.976874,
-    "expected": 14.271
-   },
-   "median": null
-  },
-  "4008671064105": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:sugars",
-   "model": {
-    "value": "fat",
-    "score": 0.968003,
-    "expected": 0.109
-   },
-   "median": {
-    "value": "salt",
-    "score": 0.993466,
-    "category_median": 0.0
-   }
-  },
-  "4013595126952": {
-   "in_lists": [
-    "model",
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": null,
-   "model": {
-    "value": "fat",
-    "score": 0.99876,
-    "expected": 0.0
-   },
-   "median": null
-  },
-  "4047247548878": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:green-teas",
-   "model": {
-    "value": "kcal",
-    "score": 0.990834,
-    "expected": 4.331
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.989079,
-    "category_median": 0.0
-   }
-  },
-  "4048132003359": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:sugar-substitutes",
-   "model": {
-    "value": "kcal",
-    "score": 0.930091,
-    "expected": 326.536
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.998702,
-    "category_median": 0.0
-   }
-  },
-  "4052700091570": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:beverages",
-   "model": {
-    "value": "proteins",
-    "score": 0.919214,
-    "expected": 3.277
-   },
-   "median": {
-    "value": "saturated_fat",
-    "score": 0.996807,
-    "category_median": 0.0
-   }
-  },
-  "4058172487392": {
+  "4018462172001": {
    "in_lists": [
     "model"
    ],
@@ -826,18 +960,19 @@
    "category": "en:puddings",
    "model": {
     "value": "sugars",
-    "score": 0.997411,
-    "expected": 57.106
+    "score": 0.999424,
+    "expected": 46.648
    },
    "median": {
     "value": "sugars",
-    "score": 0.979923,
+    "score": 0.9907,
     "category_median": 11.0
    }
   },
-  "4061458016063": {
+  "4022652240166": {
    "in_lists": [
-    "rules_untagged"
+    "model",
+    "rules_tagged"
    ],
    "rules": {
     "energy": true,
@@ -845,20 +980,59 @@
     "sugars": false,
     "saturated": false
    },
-   "rules_tagged": false,
-   "category": "en:hams",
+   "rules_tagged": true,
+   "category": null,
    "model": {
-    "value": "kcal",
-    "score": 0.978246,
-    "expected": 155.318
+    "value": "fat",
+    "score": 0.998867,
+    "expected": 0.0
+   },
+   "median": null
+  },
+  "4023900545361": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:noodles",
+   "model": {
+    "value": "proteins",
+    "score": 0.963969,
+    "expected": 2.047
    },
    "median": {
-    "value": "carbohydrates",
-    "score": 0.986979,
-    "category_median": 1.0
+    "value": "proteins",
+    "score": 0.994119,
+    "category_median": 12.0
    }
   },
-  "4061458102681": {
+  "4026939000344": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "fat",
+    "score": 0.99784,
+    "expected": 0.499
+   },
+   "median": null
+  },
+  "4041256000235": {
    "in_lists": [
     "model"
    ],
@@ -869,21 +1043,65 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:frozen-fried-potatoes",
+   "category": "en:beverages",
    "model": {
-    "value": "fat",
-    "score": 0.996968,
-    "expected": 0.295
+    "value": "salt",
+    "score": 0.999937,
+    "expected": -0.0
    },
    "median": {
-    "value": "sugars",
-    "score": 0.94754,
-    "category_median": 0.5
+    "value": "salt",
+    "score": 0.982494,
+    "category_median": 0.01
    }
   },
-  "4061463620309": {
+  "4045198831926": {
    "in_lists": [
     "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "sugars",
+    "score": 0.998421,
+    "expected": 60.559
+   },
+   "median": null
+  },
+  "4046746638950": {
+   "in_lists": [
+    "median",
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:sugar-substitutes",
+   "model": {
+    "value": "salt",
+    "score": 0.999734,
+    "expected": 0.004
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.999908,
+    "category_median": 95.8
+   }
+  },
+  "4051900003208": {
+   "in_lists": [
+    "median"
    ],
    "rules": {
     "energy": false,
@@ -894,15 +1112,188 @@
    "rules_tagged": false,
    "category": "en:cheeses",
    "model": {
-    "value": "carbohydrates",
-    "score": 0.995731,
-    "expected": -0.001
+    "value": "salt",
+    "score": 0.989839,
+    "expected": 2.03
    },
    "median": {
-    "value": "fat",
-    "score": 0.857519,
-    "category_median": 26.0
+    "value": "salt",
+    "score": 0.993182,
+    "category_median": 1.7
    }
+  },
+  "4056489036746": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:mueslis-with-fruits",
+   "model": {
+    "value": "proteins",
+    "score": 0.865867,
+    "expected": 9.389
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.940071,
+    "category_median": 10.0
+   }
+  },
+  "4056489427360": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.997171,
+    "expected": 1.519
+   },
+   "median": null
+  },
+  "4058172227905": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.994103,
+    "expected": 7.089
+   },
+   "median": null
+  },
+  "4058700818704": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:plant-based-foods",
+   "model": {
+    "value": "kcal",
+    "score": 0.967274,
+    "expected": 17.97
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.964085,
+    "category_median": 264.0
+   }
+  },
+  "4061458056991": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:candies",
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.959765,
+    "expected": 0.1
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.992258,
+    "category_median": 60.0
+   }
+  },
+  "4061461831295": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:nuts",
+   "model": {
+    "value": "salt",
+    "score": 0.947393,
+    "expected": 0.016
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.84533,
+    "category_median": 0.03
+   }
+  },
+  "4061462540707": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:sugar-substitutes",
+   "model": {
+    "value": "sugars",
+    "score": 0.99142,
+    "expected": 2.132
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.999718,
+    "category_median": 0.0
+   }
+  },
+  "4063367005985": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.999008,
+    "expected": 16.268
+   },
+   "median": null
   },
   "4063367049217": {
    "in_lists": [
@@ -927,68 +1318,10 @@
     "category_median": 9.0
    }
   },
-  "4068706954627": {
+  "4063367224768": {
    "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "kcal",
-    "score": 0.999922,
-    "expected": 348.038
-   },
-   "median": null
-  },
-  "4088500616279": {
-   "in_lists": [
-    "model",
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": null,
-   "model": {
-    "value": "sugars",
-    "score": 0.997051,
-    "expected": 8.102
-   },
-   "median": null
-  },
-  "4099200013831": {
-   "in_lists": [
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": null,
-   "model": {
-    "value": "kcal",
-    "score": 0.99375,
-    "expected": 68.174
-   },
-   "median": null
-  },
-  "4100060035373": {
-   "in_lists": [
-    "median"
+    "median",
+    "model"
    ],
    "rules": {
     "energy": false,
@@ -997,42 +1330,131 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:orange-juices",
+   "category": "en:mortadella",
    "model": {
-    "value": "proteins",
-    "score": 0.930094,
-    "expected": 0.164
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.993946,
-    "category_median": 0.7
-   }
-  },
-  "4100250006701": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:gummi-candies",
-   "model": {
-    "value": "proteins",
-    "score": 0.428443,
-    "expected": 1.669
+    "value": "saturated_fat",
+    "score": 0.999531,
+    "expected": 9.107
    },
    "median": {
     "value": "saturated_fat",
-    "score": 0.995811,
-    "category_median": 0.1
+    "score": 0.991947,
+    "category_median": 7.583
    }
   },
-  "4104720022284": {
+  "4066447124132": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:energy-bars",
+   "model": {
+    "value": "fat",
+    "score": 0.963906,
+    "expected": 2.144
+   },
+   "median": {
+    "value": "saturated_fat",
+    "score": 0.848162,
+    "category_median": 4.899
+   }
+  },
+  "4066447433555": {
+   "in_lists": [
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.999039,
+    "expected": 0.703
+   },
+   "median": null
+  },
+  "4099200018935": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:cheeses",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.996591,
+    "expected": 0.0
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.715148,
+    "category_median": 0.5
+   }
+  },
+  "4099200022918": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:snacks",
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.999358,
+    "expected": 7.752
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.96869,
+    "category_median": 51.649
+   }
+  },
+  "4104420034624": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:plant-based-spreads",
+   "model": {
+    "value": "salt",
+    "score": 0.972617,
+    "expected": 0.863
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.992693,
+    "category_median": 1.3
+   }
+  },
+  "42381402": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -1043,19 +1465,19 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:salad-dressings",
+   "category": "en:fruit-juices",
    "model": {
     "value": "kcal",
-    "score": 0.975973,
-    "expected": 5.079
+    "score": 0.988415,
+    "expected": 10.078
    },
    "median": {
-    "value": "carbohydrates",
-    "score": 0.989434,
-    "category_median": 10.0
+    "value": "sugars",
+    "score": 0.990795,
+    "category_median": 9.4
    }
   },
-  "4251105509608": {
+  "42489825": {
    "in_lists": [
     "rules_tagged"
    ],
@@ -1069,58 +1491,12 @@
    "category": null,
    "model": {
     "value": "kcal",
-    "score": 0.985155,
-    "expected": 117.389
+    "score": 0.989886,
+    "expected": 98.53
    },
    "median": null
   },
-  "4260044262499": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:protein-bars",
-   "model": {
-    "value": "kcal",
-    "score": 0.98189,
-    "expected": 413.525
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.937541,
-    "category_median": 379.0
-   }
-  },
-  "4260057141156": {
-   "in_lists": [
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": "en:salads-with-egg-or-meat-or-fish",
-   "model": {
-    "value": "kcal",
-    "score": 0.981871,
-    "expected": 217.985
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.81948,
-    "category_median": 3.595
-   }
-  },
-  "4260213392712": {
+  "4260160790234": {
    "in_lists": [
     "median"
    ],
@@ -1131,11 +1507,314 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:coconut-oils",
+   "category": "en:plant-based-spreads",
+   "model": {
+    "value": "salt",
+    "score": 0.991395,
+    "expected": 1.357
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.993967,
+    "category_median": 1.3
+   }
+  },
+  "4260175671658": {
+   "in_lists": [
+    "median",
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:sweeteners",
    "model": {
     "value": "carbohydrates",
-    "score": 0.424014,
-    "expected": 0.471
+    "score": 0.999862,
+    "expected": 0.062
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.997308,
+    "category_median": 240.0
+   }
+  },
+  "4260353178641": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.998355,
+    "expected": 17.571
+   },
+   "median": null
+  },
+  "4260363488372": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.952863,
+    "expected": 278.288
+   },
+   "median": null
+  },
+  "4260434440261": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "fat",
+    "score": 0.998295,
+    "expected": 0.242
+   },
+   "median": null
+  },
+  "4260710351762": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:mozzarella",
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.994083,
+    "expected": 14.611
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.994829,
+    "category_median": 18.0
+   }
+  },
+  "4262420250380": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "salt",
+    "score": 0.979873,
+    "expected": 0.615
+   },
+   "median": null
+  },
+  "4306188398387": {
+   "in_lists": [
+    "median",
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:evaporated-milks",
+   "model": {
+    "value": "proteins",
+    "score": 0.997498,
+    "expected": 3.695
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.998573,
+    "category_median": 6.8
+   }
+  },
+  "4311501670170": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:cheeses",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.905201,
+    "expected": -0.0
+   },
+   "median": {
+    "value": "fat",
+    "score": 0.991458,
+    "category_median": 26.0
+   }
+  },
+  "4316268627375": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.987801,
+    "expected": 18.203
+   },
+   "median": null
+  },
+  "4316268671941": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:hummus",
+   "model": {
+    "value": "kcal",
+    "score": 0.973955,
+    "expected": 191.211
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.942282,
+    "category_median": 1.2
+   }
+  },
+  "4316268701891": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:soft-cheeses-with-bloomy-rind",
+   "model": {
+    "value": "salt",
+    "score": 0.907518,
+    "expected": 1.434
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.991642,
+    "category_median": 1.6
+   }
+  },
+  "4335619260801": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:puffed-rice-cakes",
+   "model": {
+    "value": "sugars",
+    "score": 0.97674,
+    "expected": 3.409
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.997632,
+    "category_median": 389.0
+   }
+  },
+  "4337185460319": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "fat",
+    "score": 0.994177,
+    "expected": 51.919
+   },
+   "median": null
+  },
+  "4337185470509": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:young-goudas",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.362822,
+    "expected": 0.523
    },
    "median": {
     "value": "carbohydrates",
@@ -1143,55 +1822,7 @@
     "category_median": 0.0
    }
   },
-  "4260390240967": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:sugar-substitutes",
-   "model": {
-    "value": "kcal",
-    "score": 0.999675,
-    "expected": 197.104
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.709073,
-    "category_median": 28.496
-   }
-  },
-  "4260426834535": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:flavored-waters",
-   "model": {
-    "value": "kcal",
-    "score": 0.995878,
-    "expected": 0.784
-   },
-   "median": {
-    "value": "carbohydrates",
-    "score": 0.61589,
-    "category_median": 0.749
-   }
-  },
-  "4260619280026": {
+  "4337256968317": {
    "in_lists": [
     "model",
     "rules_tagged"
@@ -1205,265 +1836,15 @@
    "rules_tagged": true,
    "category": null,
    "model": {
-    "value": "kcal",
-    "score": 0.998675,
-    "expected": 2.398
-   },
-   "median": null
-  },
-  "4260634275014": {
-   "in_lists": [
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": null,
-   "model": {
-    "value": "fat",
-    "score": 0.991989,
-    "expected": 2.39
-   },
-   "median": null
-  },
-  "4260644048431": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:chocolate-based-cakes",
-   "model": {
-    "value": "sugars",
-    "score": 0.980601,
-    "expected": 9.694
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.995305,
-    "category_median": 33.0
-   }
-  },
-  "4260715298192": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:sweetened-beverages",
-   "model": {
-    "value": "fat",
-    "score": 0.995929,
-    "expected": 0.977
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.979471,
-    "category_median": 36.0
-   }
-  },
-  "4305615810430": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:vegetable-broths",
-   "model": {
-    "value": "kcal",
-    "score": 0.981887,
-    "expected": 5.719
-   },
-   "median": {
     "value": "saturated_fat",
-    "score": 0.70779,
-    "category_median": 0.1
-   }
-  },
-  "4311501688885": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:flower-honeys",
-   "model": {
-    "value": "sugars",
-    "score": 0.999893,
-    "expected": 76.919
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.999763,
-    "category_median": 75.0
-   }
-  },
-  "4311596068432": {
-   "in_lists": [
-    "model",
-    "rules_tagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": true,
-   "category": "en:cut",
-   "model": {
-    "value": "fat",
-    "score": 0.997351,
-    "expected": 36.6
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.849817,
-    "category_median": 176.0
-   }
-  },
-  "4313042737046": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:syrups",
-   "model": {
-    "value": "sugars",
-    "score": 0.950564,
-    "expected": 0.505
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.993555,
-    "category_median": 255.0
-   }
-  },
-  "4316268628273": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:getranke",
-   "model": {
-    "value": "proteins",
-    "score": 0.703122,
-    "expected": 2.509
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.997788,
-    "category_median": 0.0
-   }
-  },
-  "4335619161832": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:bodybuilding-supplements",
-   "model": {
-    "value": "proteins",
-    "score": 0.927266,
-    "expected": 18.172
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.991994,
-    "category_median": 365.0
-   }
-  },
-  "4337182000006": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:extra-virgin-olive-oils",
-   "model": {
-    "value": "carbohydrates",
-    "score": 0.999121,
-    "expected": 0.0
-   },
-   "median": {
-    "value": "carbohydrates",
-    "score": 0.998702,
-    "category_median": 0.0
-   }
-  },
-  "4337182269694": {
-   "in_lists": [
-    "model",
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": false,
-    "total": true,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "salt",
-    "score": 0.997923,
-    "expected": 0.433
+    "score": 0.99961,
+    "expected": 9.981
    },
    "median": null
   },
-  "4337185500275": {
+  "4820219970309": {
    "in_lists": [
-    "median",
+    "model",
     "rules_tagged"
    ],
    "rules": {
@@ -1473,65 +1854,15 @@
     "saturated": false
    },
    "rules_tagged": true,
-   "category": "en:candies",
+   "category": null,
    "model": {
-    "value": "proteins",
-    "score": 0.927253,
-    "expected": 0.133
+    "value": "fat",
+    "score": 0.997702,
+    "expected": 0.968
    },
-   "median": {
-    "value": "sugars",
-    "score": 0.992258,
-    "category_median": 60.0
-   }
+   "median": null
   },
-  "4337256121217": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:salmon-fillets",
-   "model": {
-    "value": "carbohydrates",
-    "score": 0.981649,
-    "expected": 1.72
-   },
-   "median": {
-    "value": "carbohydrates",
-    "score": 0.999039,
-    "category_median": 0.0
-   }
-  },
-  "4337256292344": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:getranke",
-   "model": {
-    "value": "proteins",
-    "score": 0.530057,
-    "expected": 2.911
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.997788,
-    "category_median": 0.0
-   }
-  },
-  "4337256492652": {
+  "5010477363596": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -1542,80 +1873,62 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:dark-chocolates",
+   "category": "en:crunchy-mueslis",
    "model": {
     "value": "sugars",
-    "score": 0.99218,
-    "expected": 19.396
+    "score": 0.92663,
+    "expected": 17.172
    },
    "median": {
     "value": "sugars",
-    "score": 0.978195,
-    "category_median": 31.0
+    "score": 0.961729,
+    "category_median": 17.0
    }
   },
-  "4337256740319": {
+  "5061062523406": {
    "in_lists": [
-    "median"
+    "median",
+    "rules_tagged"
    ],
    "rules": {
-    "energy": false,
+    "energy": true,
     "total": false,
     "sugars": false,
     "saturated": false
    },
-   "rules_tagged": false,
-   "category": "en:pickles",
+   "rules_tagged": true,
+   "category": "en:protein-powders",
    "model": {
-    "value": "carbohydrates",
-    "score": 0.973958,
-    "expected": 3.129
+    "value": "kcal",
+    "score": 0.994023,
+    "expected": 368.332
    },
    "median": {
-    "value": "saturated_fat",
-    "score": 0.995427,
-    "category_median": 0.1
+    "value": "kcal",
+    "score": 0.993097,
+    "category_median": 376.0
    }
   },
-  "4589862270906": {
+  "5410673006677": {
    "in_lists": [
-    "model"
+    "rules_tagged"
    ],
    "rules": {
-    "energy": false,
+    "energy": true,
     "total": false,
     "sugars": false,
     "saturated": false
    },
-   "rules_tagged": false,
+   "rules_tagged": true,
    "category": null,
    "model": {
-    "value": "salt",
-    "score": 0.998635,
-    "expected": 0.003
+    "value": "proteins",
+    "score": 0.993938,
+    "expected": 43.146
    },
    "median": null
   },
-  "4606068931926": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "carbohydrates",
-    "score": 0.998817,
-    "expected": 6.947
-   },
-   "median": null
-  },
-  "4690228116193": {
+  "5901044019667": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -1626,266 +1939,42 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:milks",
+   "category": "en:sauces",
    "model": {
+    "value": "fat",
+    "score": 0.915042,
+    "expected": 0.231
+   },
+   "median": {
     "value": "saturated_fat",
-    "score": 0.830443,
-    "expected": 0.3
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.918386,
-    "category_median": 3.4
+    "score": 0.754015,
+    "category_median": 1.3
    }
   },
-  "5000112547702": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:sweetened-beverages",
-   "model": {
-    "value": "kcal",
-    "score": 0.986916,
-    "expected": 1.005
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.994471,
-    "category_median": 36.0
-   }
-  },
-  "5000112548389": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:sweetened-beverages",
-   "model": {
-    "value": "kcal",
-    "score": 0.982006,
-    "expected": 1.026
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.993709,
-    "category_median": 36.0
-   }
-  },
-  "5201704002764": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:cheddar-cheese",
-   "model": {
-    "value": "proteins",
-    "score": 0.999526,
-    "expected": 13.7
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.999777,
-    "category_median": 25.4
-   }
-  },
-  "5203937022977": {
+  "5906716208103": {
    "in_lists": [
     "rules_untagged"
    ],
    "rules": {
-    "energy": false,
-    "total": true,
+    "energy": true,
+    "total": false,
     "sugars": false,
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:nougats",
+   "category": "en:vinegars",
    "model": {
-    "value": "salt",
-    "score": 0.993575,
-    "expected": 0.035
+    "value": "kcal",
+    "score": 0.946713,
+    "expected": 19.046
    },
    "median": {
     "value": "fat",
-    "score": 0.971239,
-    "category_median": 34.6
-   }
-  },
-  "5900334028600": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "saturated_fat",
-    "score": 0.995739,
-    "expected": 0.906
-   },
-   "median": null
-  },
-  "5901669444233": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:ground-meat-preparations",
-   "model": {
-    "value": "kcal",
-    "score": 0.950857,
-    "expected": 98.654
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.993145,
+    "score": 0.953013,
     "category_median": 0.0
    }
   },
-  "5902709121015": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": false,
-    "total": true,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:tahini",
-   "model": {
-    "value": "carbohydrates",
-    "score": 0.886627,
-    "expected": 5.512
-   },
-   "median": {
-    "value": "saturated_fat",
-    "score": 0.592476,
-    "category_median": 9.0
-   }
-  },
-  "5906827017830": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": false,
-    "total": true,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:breads",
-   "model": {
-    "value": "sugars",
-    "score": 0.897153,
-    "expected": 2.606
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.959844,
-    "category_median": 257.0
-   }
-  },
-  "6923424300928": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:noodles",
-   "model": {
-    "value": "proteins",
-    "score": 0.996189,
-    "expected": 2.435
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.99675,
-    "category_median": 12.0
-   }
-  },
-  "6926307599624": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "carbohydrates",
-    "score": 0.999087,
-    "expected": 0.067
-   },
-   "median": null
-  },
-  "7610029211597": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:bolognese-lasagne",
-   "model": {
-    "value": "saturated_fat",
-    "score": 0.997309,
-    "expected": 3.346
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.989662,
-    "category_median": 2.5
-   }
-  },
-  "7613038641539": {
+  "5908219994774": {
    "in_lists": [
     "rules_tagged"
    ],
@@ -1896,21 +1985,47 @@
     "saturated": false
    },
    "rules_tagged": true,
-   "category": "en:capsules",
+   "category": "en:seaweeds-and-their-products",
    "model": {
     "value": "kcal",
-    "score": 0.993888,
-    "expected": 19.508
+    "score": 0.978249,
+    "expected": 131.45
    },
    "median": {
-    "value": "carbohydrates",
-    "score": 0.48118,
-    "category_median": 6.4
+    "value": "salt",
+    "score": 0.9021,
+    "category_median": 1.9
    }
   },
-  "7613404181263": {
+  "6052018198563": {
    "in_lists": [
-    "median"
+    "median",
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:breakfast-cereals",
+   "model": {
+    "value": "sugars",
+    "score": 0.999237,
+    "expected": 35.413
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.995516,
+    "category_median": 10.0
+   }
+  },
+  "6297000670331": {
+   "in_lists": [
+    "median",
+    "model"
    ],
    "rules": {
     "energy": false,
@@ -1919,19 +2034,156 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:eggs-and-their-products",
+   "category": "en:grilling-cheeses",
    "model": {
-    "value": "sugars",
-    "score": 0.968516,
-    "expected": 0.794
+    "value": "saturated_fat",
+    "score": 0.997802,
+    "expected": 10.666
    },
    "median": {
     "value": "saturated_fat",
-    "score": 0.997783,
-    "category_median": 3.3
+    "score": 0.997798,
+    "category_median": 16.0
    }
   },
-  "7613413138494": {
+  "6927028302074": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:seaweeds-and-their-products",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.950982,
+    "expected": 14.235
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.699175,
+    "category_median": 1.9
+   }
+  },
+  "6952998421852": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "sugars",
+    "score": 0.996022,
+    "expected": 5.966
+   },
+   "median": null
+  },
+  "7061318089234": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:vinegars",
+   "model": {
+    "value": "kcal",
+    "score": 0.94639,
+    "expected": 14.302
+   },
+   "median": {
+    "value": "saturated_fat",
+    "score": 0.956047,
+    "category_median": 0.0
+   }
+  },
+  "7340131600421": {
+   "in_lists": [
+    "median",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:bodybuilding-supplements",
+   "model": {
+    "value": "kcal",
+    "score": 0.992623,
+    "expected": 15.783
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.999227,
+    "category_median": 365.0
+   }
+  },
+  "7610148308895": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:chocolate-candies",
+   "model": {
+    "value": "kcal",
+    "score": 0.834937,
+    "expected": 579.179
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.915574,
+    "category_median": 48.0
+   }
+  },
+  "7610271623346": {
+   "in_lists": [
+    "median",
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:cooked-pork-charcuterie",
+   "model": {
+    "value": "salt",
+    "score": 0.996426,
+    "expected": 1.695
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.999254,
+    "category_median": 1.949
+   }
+  },
+  "76106897": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -1945,40 +2197,16 @@
    "category": "en:fruit-juices",
    "model": {
     "value": "kcal",
-    "score": 0.990322,
-    "expected": 8.508
+    "score": 0.98065,
+    "expected": 19.921
    },
    "median": {
     "value": "carbohydrates",
-    "score": 0.978882,
+    "score": 0.967397,
     "category_median": 10.0
    }
   },
-  "8002670382082": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:salty-snacks",
-   "model": {
-    "value": "carbohydrates",
-    "score": 0.99941,
-    "expected": 14.087
-   },
-   "median": {
-    "value": "carbohydrates",
-    "score": 0.996186,
-    "category_median": 55.0
-   }
-  },
-  "8006165400114": {
+  "7613036290043": {
    "in_lists": [
     "model"
    ],
@@ -1989,15 +2217,42 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": null,
+   "category": "en:mustards",
    "model": {
     "value": "salt",
-    "score": 0.99993,
-    "expected": 0.0
+    "score": 0.998038,
+    "expected": 2.862
    },
-   "median": null
+   "median": {
+    "value": "salt",
+    "score": 0.989773,
+    "category_median": 2.8
+   }
   },
-  "8033488192181": {
+  "7613356490352": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:cheeses",
+   "model": {
+    "value": "kcal",
+    "score": 0.989603,
+    "expected": 165.172
+   },
+   "median": {
+    "value": "saturated_fat",
+    "score": 0.984756,
+    "category_median": 17.0
+   }
+  },
+  "8000070026940": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -2008,15 +2263,126 @@
     "saturated": false
    },
    "rules_tagged": false,
+   "category": "en:coffee-capsules",
+   "model": {
+    "value": "kcal",
+    "score": 0.989961,
+    "expected": 1.452
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.802658,
+    "category_median": 5.6
+   }
+  },
+  "8008440212061": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:beers",
+   "model": {
+    "value": "kcal",
+    "score": 0.990918,
+    "expected": 15.037
+   },
+   "median": {
+    "value": "proteins",
+    "score": 0.889589,
+    "category_median": 0.35
+   }
+  },
+  "8032715242460": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:plant-based-foods",
+   "model": {
+    "value": "kcal",
+    "score": 0.993025,
+    "expected": 23.505
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.885531,
+    "category_median": 264.0
+   }
+  },
+  "80473862": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
    "category": null,
    "model": {
     "value": "kcal",
-    "score": 0.972134,
-    "expected": 234.427
+    "score": 0.986834,
+    "expected": 177.037
    },
    "median": null
   },
-  "8710398159335": {
+  "8055002338165": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.988752,
+    "expected": 42.719
+   },
+   "median": null
+  },
+  "8337785515613": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": true
+   },
+   "rules_tagged": false,
+   "category": "en:plant-based-milk-alternatives",
+   "model": {
+    "value": "saturated_fat",
+    "score": 0.994173,
+    "expected": 0.216
+   },
+   "median": {
+    "value": "saturated_fat",
+    "score": 0.916975,
+    "category_median": 0.3
+   }
+  },
+  "8410770220003": {
    "in_lists": [
     "rules_untagged"
    ],
@@ -2027,288 +2393,46 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:Aperitiefhapjes",
+   "category": "en:flax-seeds",
    "model": {
-    "value": "saturated_fat",
-    "score": 0.726375,
-    "expected": 5.72
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.864047,
-    "category_median": 495.0
-   }
-  },
-  "8713445040259": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:crepes-and-pancakes",
-   "model": {
-    "value": "proteins",
-    "score": 0.983654,
-    "expected": 13.774
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.969994,
-    "category_median": 6.2
-   }
-  },
-  "8713576100235": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:nut-butters",
-   "model": {
-    "value": "sugars",
-    "score": 0.996125,
-    "expected": 6.185
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.991328,
-    "category_median": 5.7
-   }
-  },
-  "8713751006055": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "saturated_fat",
-    "score": 0.99862,
-    "expected": 3.993
-   },
-   "median": null
-  },
-  "8713800111464": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:confectioneries",
-   "model": {
-    "value": "proteins",
-    "score": 0.996186,
-    "expected": 2.432
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.936215,
-    "category_median": 3.7
-   }
-  },
-  "8718503380704": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:food-additives",
-   "model": {
-    "value": "salt",
-    "score": 0.998392,
-    "expected": 0.038
-   },
-   "median": {
-    "value": "salt",
-    "score": 0.614283,
-    "category_median": 0.5
-   }
-  },
-  "8718907077521": {
-   "in_lists": [
-    "median"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:coconut-milks-and-creams",
-   "model": {
-    "value": "kcal",
-    "score": 0.942814,
-    "expected": 26.961
-   },
-   "median": {
-    "value": "kcal",
-    "score": 0.99164,
-    "category_median": 177.0
-   }
-  },
-  "8718907625494": {
-   "in_lists": [
-    "median",
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:Kaas",
-   "model": {
-    "value": "salt",
-    "score": 0.996869,
-    "expected": 1.843
-   },
-   "median": {
-    "value": "sugars",
-    "score": 0.99842,
-    "category_median": 0.0
-   }
-  },
-  "8719214811198": {
-   "in_lists": [
-    "rules_untagged"
-   ],
-   "rules": {
-    "energy": true,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:lemonades",
-   "model": {
-    "value": "kcal",
-    "score": 0.99504,
-    "expected": 1.137
+    "value": "carbohydrates",
+    "score": 0.981391,
+    "expected": 3.981
    },
    "median": {
     "value": "carbohydrates",
-    "score": 0.989964,
-    "category_median": 7.4
+    "score": 0.838983,
+    "category_median": 3.0
    }
   },
-  "8719831551279": {
+  "8690816982861": {
    "in_lists": [
     "model",
     "rules_untagged"
    ],
    "rules": {
-    "energy": false,
-    "total": true,
+    "energy": true,
+    "total": false,
     "sugars": false,
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:food-additives",
+   "category": "en:vinegars",
    "model": {
-    "value": "carbohydrates",
-    "score": 0.99897,
-    "expected": 7.808
+    "value": "kcal",
+    "score": 0.998647,
+    "expected": 15.948
    },
    "median": {
-    "value": "saturated_fat",
-    "score": 0.97534,
-    "category_median": 0.1
+    "value": "kcal",
+    "score": 0.984768,
+    "category_median": 21.0
    }
   },
-  "8720299565388": {
+  "8691588084517": {
    "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": "en:beverages",
-   "model": {
-    "value": "proteins",
-    "score": 0.99967,
-    "expected": 0.414
-   },
-   "median": {
-    "value": "proteins",
-    "score": 0.969494,
-    "category_median": 0.1
-   }
-  },
-  "8850545211223": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "salt",
-    "score": 0.996408,
-    "expected": 0.128
-   },
-   "median": null
-  },
-  "8904004402162": {
-   "in_lists": [
-    "model"
-   ],
-   "rules": {
-    "energy": false,
-    "total": false,
-    "sugars": false,
-    "saturated": false
-   },
-   "rules_tagged": false,
-   "category": null,
-   "model": {
-    "value": "sugars",
-    "score": 0.999097,
-    "expected": 28.916
-   },
-   "median": null
-  },
-  "9010158016939": {
-   "in_lists": [
-    "rules_untagged"
+    "model",
+    "rules_tagged"
    ],
    "rules": {
     "energy": true,
@@ -2316,43 +2440,41 @@
     "sugars": false,
     "saturated": false
    },
-   "rules_tagged": false,
-   "category": "en:fruit-juices",
+   "rules_tagged": true,
+   "category": null,
    "model": {
-    "value": "kcal",
-    "score": 0.988476,
-    "expected": 12.334
+    "value": "proteins",
+    "score": 0.999338,
+    "expected": -0.003
    },
-   "median": {
-    "value": "carbohydrates",
-    "score": 0.977485,
-    "category_median": 10.0
-   }
+   "median": null
   },
-  "9100000045818": {
+  "8710759022407": {
    "in_lists": [
-    "model"
+    "median",
+    "model",
+    "rules_tagged"
    ],
    "rules": {
-    "energy": false,
+    "energy": true,
     "total": false,
     "sugars": false,
     "saturated": false
    },
-   "rules_tagged": false,
-   "category": "en:plant-based-foods",
+   "rules_tagged": true,
+   "category": "en:breads",
    "model": {
-    "value": "sugars",
-    "score": 0.996468,
-    "expected": 6.776
+    "value": "kcal",
+    "score": 0.998977,
+    "expected": 430.702
    },
    "median": {
-    "value": "proteins",
-    "score": 0.884037,
-    "category_median": 4.1
+    "value": "kcal",
+    "score": 0.998442,
+    "category_median": 257.0
    }
   },
-  "96130780": {
+  "8710871300285": {
    "in_lists": [
     "median"
    ],
@@ -2363,16 +2485,341 @@
     "saturated": false
    },
    "rules_tagged": false,
-   "category": "en:candies",
+   "category": "en:breads",
    "model": {
-    "value": "saturated_fat",
-    "score": 0.888889,
-    "expected": 0.489
+    "value": "salt",
+    "score": 0.986143,
+    "expected": 1.065
+   },
+   "median": {
+    "value": "salt",
+    "score": 0.995549,
+    "category_median": 1.1
+   }
+  },
+  "8714266000026": {
+   "in_lists": [
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": false,
+    "total": true,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.757394,
+    "expected": 51.94
+   },
+   "median": null
+  },
+  "8716200123426": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:dried-products-to-be-rehydrated",
+   "model": {
+    "value": "sugars",
+    "score": 0.997801,
+    "expected": 10.961
    },
    "median": {
     "value": "sugars",
-    "score": 0.992258,
-    "category_median": 60.0
+    "score": 0.896669,
+    "category_median": 4.5
+   }
+  },
+  "8718452273461": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:fruit-yogurts",
+   "model": {
+    "value": "fat",
+    "score": 0.952875,
+    "expected": 0.38
+   },
+   "median": {
+    "value": "fat",
+    "score": 0.994214,
+    "category_median": 3.0
+   }
+  },
+  "8718868063366": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:iced-coffees",
+   "model": {
+    "value": "proteins",
+    "score": 0.981071,
+    "expected": 0.265
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.994974,
+    "category_median": 8.6
+   }
+  },
+  "8718868826534": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "fat",
+    "score": 0.995062,
+    "expected": 0.329
+   },
+   "median": null
+  },
+  "8719326493473": {
+   "in_lists": [
+    "median",
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:chocolates-with-hazelnuts",
+   "model": {
+    "value": "sugars",
+    "score": 0.998697,
+    "expected": 18.4
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.999161,
+    "category_median": 40.0
+   }
+  },
+  "8722800888368": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:tomatoes",
+   "model": {
+    "value": "kcal",
+    "score": 0.994268,
+    "expected": 20.216
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.990461,
+    "category_median": 22.0
+   }
+  },
+  "8801052732343": {
+   "in_lists": [
+    "model",
+    "rules_untagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "salt",
+    "score": 0.999627,
+    "expected": 0.005
+   },
+   "median": null
+  },
+  "8852633333503": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:frozen-plant-based-foods-mixes",
+   "model": {
+    "value": "sugars",
+    "score": 0.996338,
+    "expected": 6.561
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.991031,
+    "category_median": 3.1
+   }
+  },
+  "8858135051013": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": null,
+   "model": {
+    "value": "sugars",
+    "score": 0.998977,
+    "expected": 24.517
+   },
+   "median": null
+  },
+  "8917572577187": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "kcal",
+    "score": 0.997975,
+    "expected": 0.705
+   },
+   "median": null
+  },
+  "9001810011607": {
+   "in_lists": [
+    "median"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:coffee-beans",
+   "model": {
+    "value": "kcal",
+    "score": 0.982047,
+    "expected": 0.691
+   },
+   "median": {
+    "value": "kcal",
+    "score": 0.999908,
+    "category_median": 396.6
+   }
+  },
+  "9006507004689": {
+   "in_lists": [
+    "model"
+   ],
+   "rules": {
+    "energy": false,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": false,
+   "category": "en:sausages",
+   "model": {
+    "value": "carbohydrates",
+    "score": 0.997231,
+    "expected": 3.064
+   },
+   "median": {
+    "value": "carbohydrates",
+    "score": 0.941406,
+    "category_median": 1.0
+   }
+  },
+  "9017100001494": {
+   "in_lists": [
+    "model",
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": null,
+   "model": {
+    "value": "proteins",
+    "score": 0.998512,
+    "expected": 8.725
+   },
+   "median": null
+  },
+  "90171703": {
+   "in_lists": [
+    "rules_tagged"
+   ],
+   "rules": {
+    "energy": true,
+    "total": false,
+    "sugars": false,
+    "saturated": false
+   },
+   "rules_tagged": true,
+   "category": "en:canned-meats",
+   "model": {
+    "value": "kcal",
+    "score": 0.98539,
+    "expected": 136.367
+   },
+   "median": {
+    "value": "sugars",
+    "score": 0.864706,
+    "category_median": 0.5
    }
   }
  }

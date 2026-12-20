@@ -42,7 +42,8 @@ td button .none{color:var(--mute);font-weight:400}
 .verdicts button[data-verdict="error"][aria-pressed="true"]{background:var(--red);color:#fff}
 .nav{display:flex;gap:8px;flex-wrap:wrap}
 .nav button{min-height:40px;padding:0 12px;border:0;background:var(--soft);border-radius:8px}
-.rule{font-size:.85rem;color:var(--mute)}
+.rule{font-size:.85rem;color:var(--mute);display:grid;gap:6px}
+.hint{font-weight:700;color:var(--red)}
 
 .photo{margin:0;display:grid;grid-template-rows:1fr auto;min-height:0}
 .frame{overflow:auto;background:var(--soft);min-height:0;position:relative}

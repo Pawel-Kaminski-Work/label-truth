@@ -34,15 +34,13 @@
   let differs = new Set();
 
   const num = (v) => (v === null || v === undefined ? null : Number(v));
-  const fmt = (v) => {
-    const s = v.toLocaleString('en-GB', { maximumFractionDigits: 3 });
-    return s;
-  };
+  const fmt = (v) => v.toLocaleString('en-GB', { maximumFractionDigits: 3 });
   function shown(values, name) {
     if (name === 'energy') {
       const kcal = num(values.energy_kcal);
       const kj = num(values.energy_kj);
-      if (kcal !== null && kj !== null) return `${fmt(kj)} kJ / ${fmt(kcal)} kcal`;
+      // Energy is judged in kcal. Some kJ values in the export are computed by Open Food
+      // Facts rather than entered, and no method looks at kJ.
       if (kcal !== null) return `${fmt(kcal)} kcal`;
       if (kj !== null) return `${fmt(kj)} kJ, no kcal entered`;
       return null;
@@ -95,8 +93,8 @@
     $('frame').querySelector('.missing')?.remove();
     img.hidden = false;
     img.src = it.photo_url;
-    const next = items[(cur + 1) % items.length];
-    if (next) new Image().src = next.photo_url;
+    for (const step of [1, 2]) new Image().src = items[(cur + step) % items.length].photo_url;
+    $('hint').hidden = true;
   }
 
   $('photo').addEventListener('error', () => {
@@ -109,6 +107,11 @@
 
   function decide(verdict) {
     const it = items[cur];
+    if (verdict === 'error' && differs.size === 0) {
+      $('hint').hidden = false;
+      return;
+    }
+    if (verdict !== 'error') differs.clear();
     saved[it.code] = { verdict, differs: [...differs], at: new Date().toISOString() };
     store();
     const after = items.findIndex((x, i) => i > cur && !saved[x.code]);

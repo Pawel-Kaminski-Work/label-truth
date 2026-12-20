@@ -106,6 +106,8 @@ def test_draw_is_reproducible_and_needs_a_photo():
     first = sample.draw(frame, members, {"a": 5, "b": 9}, seed=7)
     assert first == sample.draw(frame, members, {"a": 5, "b": 9}, seed=7)
     assert len(first["a"]) == 5
+    # Each list has its own random stream: a change to one size leaves the others alone.
+    assert sample.draw(frame, members, {"a": 5, "b": 2}, seed=7)["a"] == first["a"]
     # List b has only 5 products with a photo, so it gives what it has.
     assert first["b"] == ["001", "003", "005", "007", "009"]
 

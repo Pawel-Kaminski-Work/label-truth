@@ -31,11 +31,16 @@
       <button type="button" data-verdict="match"><kbd>2</kbd>Matches</button>
       <button type="button" data-verdict="unsure"><kbd>3</kbd>Can't tell</button>
     </div>
+    <p id="hint" class="hint" role="alert" hidden>Click the values that differ from the label, then choose Error.</p>
     <p class="nav">
       <button id="back" type="button"><kbd>Backspace</kbd>Back</button>
       <button id="zoom" type="button" aria-pressed="false"><kbd>Z</kbd>Full size</button>
     </p>
-    <p class="rule"><b>Error:</b> at least one value differs from the label by more than the label's rounding. A value the label does not show is not an error. <b>Can't tell:</b> no readable label, or the label of another version of the product.</p>
+    <div class="rule">
+      <p><b>Round the entry the way the label prints it.</b> If the label says 5,0 g, an entry of 5 matches and 5.4 differs. A label that prints &lt;0,5 g or 0 g matches any entry below that.</p>
+      <p><b>Energy counts in kcal.</b> A value the label does not show, or one the entry leaves empty, is not an error.</p>
+      <p><b>Can't tell:</b> no readable label, or the label of another version of the product.</p>
+    </div>
   </section>
   <figure class="photo">
     <div class="frame" id="frame" tabindex="0" aria-label="Label photo, scrollable">
