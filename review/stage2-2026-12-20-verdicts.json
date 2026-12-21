@@ -1,0 +1,929 @@
+{
+ "review_id": "stage2-2026-12-20",
+ "snapshot_date": "2026-12-20",
+ "exported_at": "2026-12-21T09:30:47.038Z",
+ "verdicts": [
+  {
+   "code": "00016750",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-20T19:01:47.104Z"
+  },
+  {
+   "code": "8719326493473",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-20T19:02:08.701Z"
+  },
+  {
+   "code": "4056489036746",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "fiber",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T08:45:55.544Z"
+  },
+  {
+   "code": "4009932003215",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "salt"
+   ],
+   "at": "2026-12-21T08:46:08.886Z"
+  },
+  {
+   "code": "8710871300285",
+   "verdict": "error",
+   "differs": [
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T08:46:24.854Z"
+  },
+  {
+   "code": "2656000005620",
+   "verdict": "error",
+   "differs": [
+    "carbohydrates"
+   ],
+   "at": "2026-12-21T08:46:38.039Z"
+  },
+  {
+   "code": "0900614603560",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T08:47:05.495Z"
+  },
+  {
+   "code": "4061462540707",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:47:12.594Z"
+  },
+  {
+   "code": "42489825",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T08:47:21.911Z"
+  },
+  {
+   "code": "4316268671941",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T08:47:34.575Z"
+  },
+  {
+   "code": "2250044004597",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:47:43.567Z"
+  },
+  {
+   "code": "4022652240166",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T08:47:49.047Z"
+  },
+  {
+   "code": "20377793",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T08:48:01.159Z"
+  },
+  {
+   "code": "5906716208103",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T08:48:05.894Z"
+  },
+  {
+   "code": "7613036290043",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:48:40.094Z"
+  },
+  {
+   "code": "4000539319709",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T08:48:52.190Z"
+  },
+  {
+   "code": "4066447433555",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T08:49:05.343Z"
+  },
+  {
+   "code": "4051900003208",
+   "verdict": "error",
+   "differs": [
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T08:49:12.534Z"
+  },
+  {
+   "code": "8055002338165",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:49:21.030Z"
+  },
+  {
+   "code": "20190330",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T08:49:23.142Z"
+  },
+  {
+   "code": "7610148308895",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "salt"
+   ],
+   "at": "2026-12-21T08:49:32.877Z"
+  },
+  {
+   "code": "20266592",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T08:49:42.159Z"
+  },
+  {
+   "code": "4820219970309",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T08:49:56.870Z"
+  },
+  {
+   "code": "4058172227905",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:50:01.576Z"
+  },
+  {
+   "code": "8718452273461",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:50:11.656Z"
+  },
+  {
+   "code": "4260353178641",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T08:50:20.229Z"
+  },
+  {
+   "code": "0030000656204",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T08:50:50.126Z"
+  },
+  {
+   "code": "4000405001479",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T08:51:04.806Z"
+  },
+  {
+   "code": "9001810011607",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T08:51:06.351Z"
+  },
+  {
+   "code": "8710759022407",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T08:51:23.950Z"
+  },
+  {
+   "code": "80473862",
+   "verdict": "error",
+   "differs": [
+    "carbohydrates"
+   ],
+   "at": "2026-12-21T08:51:33.462Z"
+  },
+  {
+   "code": "4045198831926",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:51:42.742Z"
+  },
+  {
+   "code": "8858135051013",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T08:51:47.021Z"
+  },
+  {
+   "code": "0040000473671",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T08:51:54.016Z"
+  },
+  {
+   "code": "40158938",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:00:45.263Z"
+  },
+  {
+   "code": "20759568",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:18:14.338Z"
+  },
+  {
+   "code": "8000070026940",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:18:15.822Z"
+  },
+  {
+   "code": "8718868826534",
+   "verdict": "error",
+   "differs": [
+    "fat"
+   ],
+   "at": "2026-12-21T09:18:24.377Z"
+  },
+  {
+   "code": "8337785515613",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "saturated_fat"
+   ],
+   "at": "2026-12-21T09:18:32.934Z"
+  },
+  {
+   "code": "7613356490352",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "saturated_fat"
+   ],
+   "at": "2026-12-21T09:18:40.181Z"
+  },
+  {
+   "code": "4014400919370",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:18:47.214Z"
+  },
+  {
+   "code": "4262420250380",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:18:54.102Z"
+  },
+  {
+   "code": "4260160790234",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:18:59.934Z"
+  },
+  {
+   "code": "6952998421852",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:19:09.262Z"
+  },
+  {
+   "code": "5908219994774",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:19:31.166Z"
+  },
+  {
+   "code": "4003505758007",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:19:38.382Z"
+  },
+  {
+   "code": "6052018198563",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "saturated_fat",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:20:01.870Z"
+  },
+  {
+   "code": "5010477363596",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:20:09.165Z"
+  },
+  {
+   "code": "22117359",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T09:20:15.958Z"
+  },
+  {
+   "code": "4260175671658",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:20:19.813Z"
+  },
+  {
+   "code": "5901044019667",
+   "verdict": "error",
+   "differs": [
+    "saturated_fat",
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T09:20:32.446Z"
+  },
+  {
+   "code": "4009077020719",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:20:35.910Z"
+  },
+  {
+   "code": "76106897",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:20:41.082Z"
+  },
+  {
+   "code": "6927028302074",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:20:50.110Z"
+  },
+  {
+   "code": "90171703",
+   "verdict": "error",
+   "differs": [
+    "fat"
+   ],
+   "at": "2026-12-21T09:21:04.382Z"
+  },
+  {
+   "code": "4316268627375",
+   "verdict": "error",
+   "differs": [
+    "carbohydrates"
+   ],
+   "at": "2026-12-21T09:21:11.549Z"
+  },
+  {
+   "code": "4099200018935",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:21:16.208Z"
+  },
+  {
+   "code": "340435090218891674",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:21:27.238Z"
+  },
+  {
+   "code": "7610271623346",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:21:37.273Z"
+  },
+  {
+   "code": "4058700818704",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:21:41.462Z"
+  },
+  {
+   "code": "4061458056991",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:21:45.391Z"
+  },
+  {
+   "code": "21646027",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:21:52.439Z"
+  },
+  {
+   "code": "4260434440261",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:22:03.638Z"
+  },
+  {
+   "code": "4000417060105",
+   "verdict": "error",
+   "differs": [
+    "sugars"
+   ],
+   "at": "2026-12-21T09:22:15.774Z"
+  },
+  {
+   "code": "8714266000026",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:22:22.317Z"
+  },
+  {
+   "code": "2718765003126",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T09:22:38.389Z"
+  },
+  {
+   "code": "8716200123426",
+   "verdict": "error",
+   "differs": [
+    "saturated_fat"
+   ],
+   "at": "2026-12-21T09:22:55.536Z"
+  },
+  {
+   "code": "4056489427360",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:23:02.102Z"
+  },
+  {
+   "code": "4061461831295",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:23:51.869Z"
+  },
+  {
+   "code": "4063367224768",
+   "verdict": "error",
+   "differs": [
+    "saturated_fat",
+    "salt"
+   ],
+   "at": "2026-12-21T09:24:01.936Z"
+  },
+  {
+   "code": "4046746638950",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:24:05.969Z"
+  },
+  {
+   "code": "8852633333503",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:24:10.502Z"
+  },
+  {
+   "code": "20768188",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:24:16.750Z"
+  },
+  {
+   "code": "5410673006677",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:24:26.759Z"
+  },
+  {
+   "code": "4041256000235",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:24:31.725Z"
+  },
+  {
+   "code": "9006507004689",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:25:00.599Z"
+  },
+  {
+   "code": "4008401579763",
+   "verdict": "error",
+   "differs": [
+    "carbohydrates",
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T09:25:06.903Z"
+  },
+  {
+   "code": "4002627401785",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:25:13.309Z"
+  },
+  {
+   "code": "4009900397988",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:25:19.637Z"
+  },
+  {
+   "code": "3487400005328",
+   "verdict": "error",
+   "differs": [
+    "carbohydrates",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:25:29.245Z"
+  },
+  {
+   "code": "4337185460319",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "proteins",
+    "carbohydrates"
+   ],
+   "at": "2026-12-21T09:25:55.367Z"
+  },
+  {
+   "code": "8722800888368",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:26:09.551Z"
+  },
+  {
+   "code": "8691588084517",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T09:26:17.941Z"
+  },
+  {
+   "code": "7061318089234",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:26:23.600Z"
+  },
+  {
+   "code": "4311501670170",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:26:28.760Z"
+  },
+  {
+   "code": "4066447124132",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T09:26:36.181Z"
+  },
+  {
+   "code": "8718868063366",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:26:40.414Z"
+  },
+  {
+   "code": "4063367005985",
+   "verdict": "error",
+   "differs": [
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T09:26:49.958Z"
+  },
+  {
+   "code": "8008440212061",
+   "verdict": "error",
+   "differs": [
+    "proteins"
+   ],
+   "at": "2026-12-21T09:26:55.215Z"
+  },
+  {
+   "code": "4000140711947",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:27:01.567Z"
+  },
+  {
+   "code": "4260710351762",
+   "verdict": "error",
+   "differs": [
+    "saturated_fat",
+    "sugars"
+   ],
+   "at": "2026-12-21T09:27:12.353Z"
+  },
+  {
+   "code": "4006040033424",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:27:20.005Z"
+  },
+  {
+   "code": "20244347",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:27:24.903Z"
+  },
+  {
+   "code": "4337256968317",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:27:26.654Z"
+  },
+  {
+   "code": "4007656056005",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:27:33.575Z"
+  },
+  {
+   "code": "20524098",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:27:39.711Z"
+  },
+  {
+   "code": "9017100001494",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "carbohydrates",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:27:48.038Z"
+  },
+  {
+   "code": "4104420034624",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:27:57.863Z"
+  },
+  {
+   "code": "4260363488372",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:28:07.958Z"
+  },
+  {
+   "code": "42381402",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:28:15.214Z"
+  },
+  {
+   "code": "20996123",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:28:16.925Z"
+  },
+  {
+   "code": "4026939000344",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "salt"
+   ],
+   "at": "2026-12-21T09:28:24.781Z"
+  },
+  {
+   "code": "6297000670331",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:28:26.566Z"
+  },
+  {
+   "code": "8410770220003",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:28:36.368Z"
+  },
+  {
+   "code": "8690816982861",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:28:42.222Z"
+  },
+  {
+   "code": "4018462172001",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:28:46.798Z"
+  },
+  {
+   "code": "4099200022918",
+   "verdict": "error",
+   "differs": [
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T09:29:00.958Z"
+  },
+  {
+   "code": "4316268701891",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:29:05.286Z"
+  },
+  {
+   "code": "7340131600421",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:29:08.422Z"
+  },
+  {
+   "code": "4023900545361",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:29:13.766Z"
+  },
+  {
+   "code": "8801052732343",
+   "verdict": "unsure",
+   "differs": [],
+   "at": "2026-12-21T09:29:15.870Z"
+  },
+  {
+   "code": "5061062523406",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:29:27.933Z"
+  },
+  {
+   "code": "4306188398387",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:29:34.886Z"
+  },
+  {
+   "code": "4335619260801",
+   "verdict": "error",
+   "differs": [
+    "energy",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "proteins",
+    "salt"
+   ],
+   "at": "2026-12-21T09:29:46.853Z"
+  },
+  {
+   "code": "4005249003115",
+   "verdict": "error",
+   "differs": [
+    "fat",
+    "sugars",
+    "salt"
+   ],
+   "at": "2026-12-21T09:29:55.590Z"
+  },
+  {
+   "code": "8032715242460",
+   "verdict": "error",
+   "differs": [
+    "energy"
+   ],
+   "at": "2026-12-21T09:30:04.110Z"
+  },
+  {
+   "code": "4063367049217",
+   "verdict": "error",
+   "differs": [
+    "fat"
+   ],
+   "at": "2026-12-21T09:30:11.886Z"
+  },
+  {
+   "code": "4337185470509",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:30:16.782Z"
+  },
+  {
+   "code": "0017400105051",
+   "verdict": "match",
+   "differs": [],
+   "at": "2026-12-21T09:30:26.150Z"
+  },
+  {
+   "code": "8917572577187",
+   "verdict": "error",
+   "differs": [
+    "salt"
+   ],
+   "at": "2026-12-21T09:30:32.224Z"
+  }
+ ]
+}
