@@ -103,7 +103,7 @@ tests/
 
 Contains data from [Open Food Facts](https://world.openfoodfacts.org), available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Product images are by Open Food Facts contributors and are available under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/); the page loads them from Open Food Facts and credits them.
 
-This repository holds code and a few hand-written notes on the example labels. Data is downloaded at run time. The tables the pipeline publishes as release assets are derived from Open Food Facts and are released under the ODbL.
+This repository holds code, a few hand-written notes on the example labels and, in `review/`, the 120 products of the stage 2 sample. Everything else is downloaded at run time. The stage 2 sample and the tables the pipeline publishes as release assets are derived from Open Food Facts and are released under the ODbL.
 
 The code is released under the [MIT licence](LICENSE).
 

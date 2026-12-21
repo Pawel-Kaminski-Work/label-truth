@@ -59,3 +59,10 @@ show, or one the entry leaves empty, is not an error.
 Backspace goes back, Z switches the photo between fit and full size. Verdicts stay in the
 browser until "Download verdicts" saves them as `stage2-2026-12-20-verdicts.json`, which
 goes into this folder.
+
+## Data
+
+`stage2-sample.js` and `stage2-lists.json` contain data from [Open Food Facts](https://world.openfoodfacts.org),
+available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/), and are
+released under the ODbL. The review page loads the label photos from Open Food Facts; they are
+by its contributors and available under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/).
