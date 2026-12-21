@@ -41,6 +41,21 @@ Fixed before the first verdict:
   method is called better than another only when the interval of the difference excludes
   zero; otherwise the page says this sample does not settle it.
 
+## Verdicts and result
+
+- `stage2-2026-12-20-verdicts.json`: the verdicts as exported from the review page, unchanged.
+- `stage2-2026-12-20-corrections.json`: corrections the reviewer decided after the review, each
+  with what it replaces and why. There is one: the first verdict of the review was given before
+  the page said how to mark a value that differs.
+- `stage2-results.json`: the result, written by `python -m label_truth.model.score --review review`.
+  A test checks that it is what the committed verdicts and corrections score.
+
+63 products had a wrong value, 43 matched the label and 14 could not be judged. When a stage 1
+rule flags an entry, a value it computes with is wrong in 68% of cases (95% interval 55–78%); for
+the model's flags, the value it points at is wrong in 38% (21–57%). The rules are ahead by 30
+points (interval 6 to 50). The other comparisons are not settled by this sample. The README at
+the top of the repository has the full table.
+
 ## How to review
 
 Open `index.html` in a browser. For each product, compare the entered values with the

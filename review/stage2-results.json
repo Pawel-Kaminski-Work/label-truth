@@ -1,0 +1,172 @@
+{
+ "review_id": "stage2-2026-12-20",
+ "snapshot_date": "2026-12-20",
+ "verdicts": {
+  "error": 63,
+  "match": 43,
+  "unsure": 14
+ },
+ "corrections": 1,
+ "lists": {
+  "rules_untagged": {
+   "drawn": 30,
+   "unsure": 5,
+   "judged": 25,
+   "product": {
+    "errors": 14,
+    "share": 0.56,
+    "interval": [
+     0.3707,
+     0.7333
+    ]
+   },
+   "value": {
+    "errors": 11,
+    "share": 0.44,
+    "interval": [
+     0.2667,
+     0.6293
+    ]
+   }
+  },
+  "rules_tagged": {
+   "drawn": 30,
+   "unsure": 1,
+   "judged": 29,
+   "product": {
+    "errors": 25,
+    "share": 0.8621,
+    "interval": [
+     0.6944,
+     0.945
+    ]
+   },
+   "value": {
+    "errors": 23,
+    "share": 0.7931,
+    "interval": [
+     0.6161,
+     0.9015
+    ]
+   }
+  },
+  "model": {
+   "drawn": 30,
+   "unsure": 6,
+   "judged": 24,
+   "product": {
+    "errors": 13,
+    "share": 0.5417,
+    "interval": [
+     0.3507,
+     0.7211
+    ]
+   },
+   "value": {
+    "errors": 9,
+    "share": 0.375,
+    "interval": [
+     0.2116,
+     0.5729
+    ]
+   }
+  },
+  "median": {
+   "drawn": 30,
+   "unsure": 2,
+   "judged": 28,
+   "product": {
+    "errors": 11,
+    "share": 0.3929,
+    "interval": [
+     0.2357,
+     0.5759
+    ]
+   },
+   "value": {
+    "errors": 9,
+    "share": 0.3214,
+    "interval": [
+     0.1793,
+     0.5066
+    ]
+   }
+  }
+ },
+ "rules": {
+  "weights": {
+   "rules_untagged": 1449,
+   "rules_tagged": 2914
+  },
+  "product": {
+   "share": 0.7617,
+   "interval": [
+    0.6381,
+    0.8512
+   ]
+  },
+  "value": {
+   "share": 0.6758,
+   "interval": [
+    0.5483,
+    0.781
+   ]
+  }
+ },
+ "comparisons": {
+  "model_vs_rules": {
+   "product": {
+    "difference": -0.2201,
+    "interval": [
+     -0.4255,
+     0.013
+    ],
+    "settled": false
+   },
+   "value": {
+    "difference": -0.3008,
+    "interval": [
+     -0.5003,
+     -0.0598
+    ],
+    "settled": true
+   }
+  },
+  "model_vs_median": {
+   "product": {
+    "difference": 0.1488,
+    "interval": [
+     -0.1213,
+     0.3982
+    ],
+    "settled": false
+   },
+   "value": {
+    "difference": 0.0536,
+    "interval": [
+     -0.2006,
+     0.3031
+    ],
+    "settled": false
+   }
+  },
+  "median_vs_rules": {
+   "product": {
+    "difference": -0.3689,
+    "interval": [
+     -0.5498,
+     -0.1395
+    ],
+    "settled": true
+   },
+   "value": {
+    "difference": -0.3544,
+    "interval": [
+     -0.5363,
+     -0.1264
+    ],
+    "settled": true
+   }
+  }
+ }
+}

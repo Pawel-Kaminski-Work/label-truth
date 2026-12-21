@@ -1,0 +1,13 @@
+{
+ "review_id": "stage2-2026-12-20",
+ "note": "Corrections to stage2-2026-12-20-verdicts.json, which stays as exported. Each one was decided by the reviewer and is applied when the verdicts are scored.",
+ "corrections": [
+  {
+   "code": "00016750",
+   "was": {"verdict": "match", "differs": []},
+   "now": {"verdict": "error", "differs": ["energy"]},
+   "decided": "2026-12-21",
+   "reason": "The first verdict of the review, given before the page said how to mark a value that differs. The entry has 13 kcal; the label prints 139 kJ / 33 kcal."
+  }
+ ]
+}
