@@ -8,7 +8,7 @@ Label Truth checks product data from [Open Food Facts](https://world.openfoodfac
 
 **Live page: [pawel-kaminski-work.github.io/label-truth](https://pawel-kaminski-work.github.io/label-truth/)**, rebuilt after every daily run.
 
-> **Status: stage 1 of 4 runs; stage 2 is in progress.** The daily pipeline and the page run. Stage 2 has drawn a blind sample of 120 products, which is being checked by hand against the label photos.
+> **Status: stages 1 and 2 of 4 are done.** The daily pipeline and the page run. In stage 2, a blind hand check against the label photos found the simple stage 1 rules more often right than the model: see [Stage 2 result](#stage-2-result).
 
 ## Why
 
@@ -32,7 +32,28 @@ From the Open Food Facts export of 19 December 2026. The page shows the numbers 
 | Sugars exceed carbohydrate | 236 | 87 |
 | Saturated fat exceeds fat | 133 | 55 |
 
-The entered value is not the truth: it is the thing under suspicion. Some flags are false alarms (lemon juice gets part of its energy from citric acid, which the energy rule leaves out), so stage 2 measures how many flags are real on a sample checked by hand against the label photo.
+The entered value is not the truth: it is the thing under suspicion. Some flags are false alarms (lemon juice gets part of its energy from citric acid, which the energy rule leaves out), so stage 2 measured how many flags are real on a sample checked by hand against the label photo.
+
+## Stage 2 result
+
+120 flagged products from the export of 20 December 2026, drawn at random from four lists and judged against the label photo without knowing which list each came from. 14 could not be judged (no readable label, or the label of another version) and are left out.
+
+| Flagged by | Judged | The value it pointed at is wrong | Any value in the entry is wrong |
+|---|---:|---:|---:|
+| Stage 1 rules, both lists weighted by size | 54 | **68%** (55–78%) | 76% (64–85%) |
+| &nbsp;&nbsp;not tagged by Open Food Facts | 25 | 11 (44%) | 14 (56%) |
+| &nbsp;&nbsp;tagged by Open Food Facts | 29 | 23 (79%) | 25 (86%) |
+| Model | 24 | 9 (38%) | 13 (54%) |
+| Category-median rule | 28 | 9 (32%) | 11 (39%) |
+
+95% intervals in brackets: Wilson for one list, Agresti–Caffo for the weighted rules and for differences.
+
+- **The rules beat the model.** When a stage 1 rule flags an entry, a value the rule computes with is wrong in 68% of cases; when the model flags one, the value it points at is wrong in 38%. The rules are ahead by 30 points (95% interval 6 to 50).
+- **Not settled by this sample:** the gap counting a wrong value anywhere in the entry (22 points, interval −43 to 1), and the model against the category-median rule (5 points, interval −20 to 30).
+- **Why the model loses:** it flags what is unusual, not what is impossible. Most of its false alarms were labelled exactly as entered: sweets and a pudding with no sugar, glass noodles with no sugar, dried meat with no saturated fat. The rules flag entries that contradict themselves, and a contradiction is usually a real error.
+- **The flags Open Food Facts does not tag:** 14 of 25 judged had a wrong value somewhere in the entry (56%, interval 37–73%).
+
+The verdicts, the reviewer's one correction, the frozen lists and the scoring are in [`review/`](review/README.md); `python -m label_truth.model.score` reproduces the numbers, and a test checks that the published results are what the committed verdicts score.
 
 ## How it works
 
@@ -83,9 +104,9 @@ Tests: `pytest`. The Spark tests are skipped when PySpark is not installed; CI s
 src/label_truth/ingest/     snapshot of the Open Food Facts export (bronze)
 src/label_truth/pipeline/   silver, gold, data-quality expectations, state between runs
 src/label_truth/site/       builds the page from the data of a run
-src/label_truth/model/      stage 2: two rankings of implausible values and the blind review sample
+src/label_truth/model/      stage 2: two rankings of implausible values, the blind review sample and its scoring
 site/                       the page, the hand-picked example products and the preview image
-review/                     the stage 2 sample, its scoring rules and the page used to judge it
+review/                     the stage 2 sample, the verdicts, the results and the page used to judge it
 tests/
 .github/workflows/          CI (tests, lint, secret scan) and the daily pipeline, which also publishes the page
 ```
@@ -95,7 +116,7 @@ tests/
 | Stage | What you will see |
 |---|---|
 | 1. Ingest and data layers | A page refreshed every day, showing how many products have internally inconsistent values. **Running.** |
-| 2. Machine learning on numbers | A model that flags implausible values, compared honestly with a simple rule. **In progress:** [the blind review](review/README.md) |
+| 2. Machine learning on numbers | A model that flags implausible values, compared honestly with simple rules. **Done:** the stage 1 rules were more often right ([result](#stage-2-result)) |
 | 3. Vision model with a confidence gate | The label photo, the model's reading, its confidence and the decision. The error rate is measured on a hand-checked sample and shown with its sample size |
 | 4. Power BI | A semantic model on the gold layer, with row-level security by country |
 

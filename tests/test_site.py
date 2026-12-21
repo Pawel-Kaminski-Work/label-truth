@@ -65,6 +65,22 @@ def test_build_joins_notes_with_current_entries(tmp_path):
     )
 
 
+def test_build_takes_the_scored_review_when_there_is_one(tmp_path):
+    static = _static(tmp_path, [NOTE])
+    state = tmp_path / "state"
+    state.mkdir()
+    review = tmp_path / "review"
+    review.mkdir()
+
+    build.build(state, static, tmp_path / "without", review=review)
+    assert not (tmp_path / "without" / "data" / "stage2.json").exists()
+
+    (review / "stage2-results.json").write_text(json.dumps({"review_id": "x"}))
+    build.build(state, static, tmp_path / "with", review=review)
+    copied = tmp_path / "with" / "data" / "stage2.json"
+    assert json.loads(copied.read_text(encoding="utf-8")) == {"review_id": "x"}
+
+
 def test_build_after_a_failed_first_run_has_no_numbers(tmp_path):
     static = _static(tmp_path, [NOTE])
     empty_state = tmp_path / "state"

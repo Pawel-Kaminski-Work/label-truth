@@ -96,6 +96,47 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margi
 .row .n b{color:var(--ink);font-size:1rem}
 .note{font-size:.9rem;color:var(--mute);max-width:66ch;margin-top:18px}
 
+/* stage 2: the hand check */
+.s2-lead{max-width:70ch;color:var(--mute);margin-top:10px}
+.s2-table{container-type:inline-size}
+.s2 table{border-collapse:collapse;width:100%;font-size:.95rem}
+.s2 caption{caption-side:bottom;text-align:left;font-size:.9rem;color:var(--mute);padding-top:12px}
+.s2 th,.s2 td{padding:12px 14px 12px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.s2 thead th{font-weight:650;font-size:.9rem;border-bottom-width:2px;vertical-align:bottom}
+.s2 tbody th{font-weight:700;line-height:1.3}
+.s2 tbody th small{display:block;font-weight:400;font-size:.85rem;color:var(--mute);margin-top:2px}
+.s2 tr.sub th{padding-left:1.1em;font-weight:600}
+.s2 tr.lead-row>*{border-bottom-color:transparent}
+.ci{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:2px 10px;min-width:8.5rem}
+.ci b{font-size:1.25rem;font-weight:800;font-stretch:78%;font-variant-numeric:tabular-nums}
+.ci .r{font-size:.82rem;color:var(--mute);line-height:1.3}
+.ci .nw{white-space:nowrap}
+.ci i{grid-column:1/-1;position:relative;display:block;height:12px;margin-top:4px}
+.ci i::before,.ci i::after{content:"";position:absolute}
+.ci i::before{top:5px;height:2px;left:calc(var(--lo)*1%);width:calc((var(--hi) - var(--lo))*1%);background:var(--ink);border-radius:1px}
+.ci i::after{top:2px;width:8px;height:8px;border-radius:50%;background:var(--ink);left:calc(var(--p)*1% - 4px);box-shadow:0 0 0 2px var(--bg)}
+.ci i{background:linear-gradient(var(--skel),var(--skel)) 0 50%/100% 1px no-repeat}
+td.key .ci b{background:var(--marker);color:#000;padding:0 6px;margin-left:-6px;justify-self:start}
+.finds{display:grid;gap:24px;align-content:start}
+.finds div{display:grid;gap:6px}
+.finds p{max-width:52ch}
+@container (width < 520px){
+  .s2 table,.s2 thead,.s2 tbody,.s2 tr,.s2 th,.s2 td{display:block}
+  .s2 thead{display:none}
+  .s2 caption{display:block;padding:0 0 8px}
+  .s2 .ci{max-width:22rem}
+  .s2 tr{border-bottom:1px solid var(--rule);padding:10px 0}
+  .s2 tr.lead-row{border-bottom-color:transparent}
+  .s2 th,.s2 td,.s2 tr.sub th{border:0;padding:4px 0}
+  .s2 tr.sub{padding-left:1.1em}
+  .s2 td::before{display:block;font-size:.85rem;font-weight:600;margin-bottom:2px}
+  .s2 td:nth-of-type(1)::before{content:"The value it pointed at is wrong"}
+  .s2 td:nth-of-type(2)::before{content:"Any value in the entry is wrong"}
+}
+@media (forced-colors: active){
+  .ci i::before,.ci i::after{background:CanvasText;forced-color-adjust:none}
+}
+
 /* runs */
 .runs .grid2{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .chart{position:relative;min-height:220px;border-left:2px solid var(--rule);border-bottom:2px solid var(--rule)}

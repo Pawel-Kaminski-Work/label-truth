@@ -5,6 +5,9 @@
 
 With --failed, the run that builds the page did not finish. The data folder then holds
 the state saved by the last good run, and the page says that the latest run failed.
+
+The scored stage 2 review (review/stage2-results.json) goes along when it exists; it is a
+fixed sample, not a daily number, so it does not depend on the run.
 """
 
 from __future__ import annotations
@@ -64,7 +67,9 @@ def _read(path: Path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
-def build(data: Path, static: Path, out: Path, failed: bool = False) -> dict:
+def build(
+    data: Path, static: Path, out: Path, failed: bool = False, review: Path | None = None
+) -> dict:
     """Write the page to ``out`` and return what went into data/latest.json."""
     latest = {
         "run": {
@@ -86,6 +91,9 @@ def build(data: Path, static: Path, out: Path, failed: bool = False) -> dict:
         ("examples", examples),
     ):
         (out / "data" / f"{name}.json").write_text(json.dumps(content), encoding="utf-8")
+    stage2 = review / "stage2-results.json" if review else None
+    if stage2 and stage2.exists():
+        shutil.copyfile(stage2, out / "data" / "stage2.json")
     return latest
 
 
@@ -95,8 +103,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--static", type=Path, default=Path("site"))
     parser.add_argument("--out", type=Path, default=Path("_site"))
     parser.add_argument("--failed", action="store_true", help="The latest run did not finish")
+    parser.add_argument("--review", type=Path, default=Path("review"), help="Scored review")
     args = parser.parse_args(argv)
-    latest = build(args.data, args.static, args.out, args.failed)
+    latest = build(args.data, args.static, args.out, args.failed, args.review)
     print(f"Page built in {args.out}: run {latest['run']['status']}")
     return 0
 

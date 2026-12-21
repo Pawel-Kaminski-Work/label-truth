@@ -57,7 +57,7 @@
         <div class="fig"><b id="f-checked">000,000</b><span id="f-checked-t">products checked, of 000,000 sold in the three countries</span></div>
         <div class="fig key"><b id="f-flagged">0,000</b><span id="f-flagged-t">entries contradict themselves, 0.0%</span></div>
         <div class="fig"><b id="f-tagged">0,000</b><span>of them already tagged by Open Food Facts</span></div>
-        <div class="fig"><b id="f-untagged">0,000</b><span>of them not tagged. Stage 2 checks how many are real errors</span></div>
+        <div class="fig"><b id="f-untagged">0,000</b><span id="f-untagged-t">of them not tagged by Open Food Facts</span></div>
       </div>
       <p id="since">Change since the previous run appears after the second daily run.</p>
     </div>
@@ -116,12 +116,39 @@
       <div>
         <div class="legend"><span><i class="sw" style="background:var(--red)"></i>Already tagged by Open Food Facts</span><span><i class="sw" style="background:var(--gold)"></i>Not tagged</span></div>
         <ul class="bars" id="bars-checks"></ul>
-        <p class="note">A product counts as checked when its entry has energy, fat, carbohydrate and protein; drinks with alcohol are left out. A product can fail more than one check, so the rows can add up to more than the total. The energy check uses the EU factors (4 kcal per gram of carbohydrate and protein, 9 for fat, 2 for fibre) with a 30% tolerance and a 5 kcal margin. Tagged means Open Food Facts flags the same contradiction. Some flags are false alarms: lemon juice, for example, gets part of its energy from citric acid, which the rule leaves out. Stage 2 measures how many flags are real. Kilojoules are not checked: some kJ values in the export are calculated by Open Food Facts, not entered.</p>
+        <p class="note">A product counts as checked when its entry has energy, fat, carbohydrate and protein; drinks with alcohol are left out. A product can fail more than one check, so the rows can add up to more than the total. The energy check uses the EU factors (4 kcal per gram of carbohydrate and protein, 9 for fat, 2 for fibre) with a 30% tolerance and a 5 kcal margin. Tagged means Open Food Facts flags the same contradiction. Some flags are false alarms: lemon juice, for example, gets part of its energy from citric acid, which the rule leaves out. How many flags are real errors was checked by hand, below. Kilojoules are not checked: some kJ values in the export are calculated by Open Food Facts, not entered.</p>
       </div>
       <div>
         <h3>Share of checked entries with a contradiction</h3>
         <ul class="bars" id="bars-country" style="margin-top:14px"></ul>
         <p class="note">A product sold in several countries counts in each.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band s2" id="stage2" aria-labelledby="s2-h" data-region aria-busy="true" inert aria-hidden="true">
+  <div class="wrap">
+    <h2 id="s2-h">Checked by hand, the simple rules beat the model</h2>
+    <p class="s2-lead" id="s2-lead" data-sk>Flagged products drawn at random from four lists and judged against the label photo, without knowing which list each came from.</p>
+    <div class="grid2">
+      <div class="s2-table">
+        <table>
+          <caption id="s2-cap">Share of judged flags with a real error, with its 95% interval. The bar runs from 0 to 100%.</caption>
+          <thead><tr><th scope="col">Flagged by</th><th scope="col">The value it pointed at is wrong</th><th scope="col">Any value in the entry is wrong</th></tr></thead>
+          <tbody id="s2-rows">
+            <tr><th scope="row"><span data-sk>Stage 1 rules</span></th><td><span data-sk>00%</span></td><td><span data-sk>00%</span></td></tr>
+            <tr><th scope="row"><span data-sk>Model</span></th><td><span data-sk>00%</span></td><td><span data-sk>00%</span></td></tr>
+            <tr><th scope="row"><span data-sk>Category median</span></th><td><span data-sk>00%</span></td><td><span data-sk>00%</span></td></tr>
+          </tbody>
+        </table>
+        <p class="note" id="s2-note" data-sk>How the sample was drawn and scored.</p>
+      </div>
+      <div class="finds">
+        <div><h3>The rules win</h3><p id="s2-win" data-sk>Placeholder for the comparison with the rules.</p></div>
+        <div><h3>What this sample does not settle</h3><p id="s2-open" data-sk>Placeholder for the open comparisons.</p></div>
+        <div><h3>Why the model loses</h3><p>It flags what is unusual, not what is impossible. Most of its false alarms were labelled exactly as entered: sweets and a pudding with no sugar, glass noodles with no sugar, dried meat with no saturated fat. The rules flag entries that contradict themselves, and a contradiction is usually a real error.</p></div>
+        <div><h3>The flags Open Food Facts does not tag</h3><p id="s2-untagged" data-sk>Placeholder for the untagged flags.</p></div>
       </div>
     </div>
   </div>
@@ -153,10 +180,10 @@
       <li><span class="st done"><svg class="i"><use href="#i-check"/></svg>Runs daily</span><h3>Ingest</h3><p>GitHub Actions downloads that day's export and keeps the products sold in Poland, Germany and the Netherlands.</p></li>
       <li><span class="st done"><svg class="i"><use href="#i-check"/></svg>Runs daily</span><h3>Bronze, silver, gold</h3><p>PySpark layers with data-quality expectations; a run that breaks one publishes nothing.</p></li>
       <li><span class="st done"><svg class="i"><use href="#i-check"/></svg>Runs daily</span><h3>Checks</h3><p>Energy against the EU factors and three physical limits, each compared with the Open Food Facts tag for the same problem.</p></li>
-      <li class="todo"><span class="st todo"><svg class="i"><use href="#i-dots"/></svg>Stage 2</span><h3>Model</h3><p>Flags implausible values, such as 5.6 g of sugar in a chocolate bar. Its flags and the rules' are checked by hand; if the model does not beat the rules, this page says so.</p></li>
+      <li><span class="st done"><svg class="i"><use href="#i-check"/></svg>Checked by hand</span><h3>Model</h3><p>Flags implausible values, such as 5.6 g of sugar in a chocolate bar. A blind check against the label photos found the stage 1 rules more often right. <a href="#stage2">The result</a></p></li>
       <li class="todo"><span class="st todo"><svg class="i"><use href="#i-dots"/></svg>Stage 3</span><h3>Label reading</h3><p>An open vision model reads the nutrition table, and a confidence threshold decides: automatic fix or a person. The error rate comes from a hand-checked sample of stated size.</p></li>
       <li class="todo"><span class="st todo"><svg class="i"><use href="#i-dots"/></svg>Stage 4</span><h3>Team view</h3><p>A Power BI model on the gold layer, with row-level security by country.</p></li>
-      <li><span class="st done"><svg class="i"><use href="#i-check"/></svg>Runs daily</span><h3>This page</h3><p>Static files and three small JSON files, rebuilt after every run. No server, no keys.</p></li>
+      <li><span class="st done"><svg class="i"><use href="#i-check"/></svg>Runs daily</span><h3>This page</h3><p>Static files and four small JSON files, rebuilt after every run. No server, no keys.</p></li>
     </ol>
   </div>
 </section>

@@ -1,4 +1,4 @@
-// Fills the page from data/latest.json, data/history.json and data/examples.json.
+// Fills the page from data/latest.json, data/history.json, data/examples.json and data/stage2.json.
 // Every value from those files goes in as text (textContent or esc()), never as markup.
 {
   const $ = (id) => document.getElementById(id);
@@ -88,6 +88,59 @@
     $('bars-country').innerHTML = shares.map((c) => `<li><span class="lab">${esc(NAMES[c.country] || c.country)}</span><div class="row">
       <div class="track" style="width:${c.share / smax * 60}%"><s class="a" style="flex:1"></s></div>
       <span class="n"><b>${c.share.toFixed(1)}%</b>, ${fmt(c.flagged)} of ${fmt(c.checked)}</span></div></li>`).join('');
+  }
+
+  // Stage 2: the hand check of a frozen sample of flags, from data/stage2.json.
+  const pc = (v) => Math.round(v * 100);
+  const signed = (v) => (v < 0 ? `−${-v}` : `${v}`);
+  const REVIEW_DIR = 'https://github.com/Pawel-Kaminski-Work/label-truth/tree/main/review';
+  function ciCell(m, count, key) {
+    const [lo, hi] = m.interval.map(pc);
+    const p = pc(m.share);
+    const counted = count ? `${count.errors} of ${count.judged}, ` : '';
+    return `<td${key ? ' class="key"' : ''}><span class="ci"><b>${p}%</b><span class="r">${counted}<span class="nw">interval ${lo}–${hi}%</span></span>
+      <i style="--lo:${lo};--hi:${hi};--p:${p}" aria-hidden="true"></i></span></td>`;
+  }
+  // "The rules are ahead by 30 points (95% interval 6 to 50)" or "a gap this sample does not settle".
+  function gap(c, a, b) {
+    const [lo, hi] = c.interval.map(pc);
+    if (!c.settled) return `${a} and ${b} are ${Math.abs(pc(c.difference))} points apart, a gap this sample does not settle (95% interval ${signed(lo)} to ${signed(hi)})`;
+    return c.difference > 0
+      ? `${a} are ahead by ${pc(c.difference)} points (95% interval ${lo} to ${hi})`
+      : `${b} are ahead by ${-pc(c.difference)} points (95% interval ${-hi} to ${-lo})`;
+  }
+
+  function renderStage2(r) {
+    const L = r.lists, n = r.verdicts, total = n.error + n.match + n.unsure;
+    const row = (name, label, sub, cls = '') => `<tr${cls ? ` class="${cls}"` : ''}><th scope="row">${label}<small>${sub}</small></th>
+      ${ciCell(L[name].value, { errors: L[name].value.errors, judged: L[name].judged })}${ciCell(L[name].product, { errors: L[name].product.errors, judged: L[name].judged })}</tr>`;
+    const judged = (name) => `${L[name].judged} judged, ${L[name].unsure} could not be`;
+    $('s2-rows').innerHTML = `<tr class="lead-row"><th scope="row">Stage 1 rules<small>both lists, weighted by size</small></th>${ciCell(r.rules.value, null, true)}${ciCell(r.rules.product, null)}</tr>
+      ${row('rules_untagged', 'not tagged by Open Food Facts', judged('rules_untagged'), 'sub')}
+      ${row('rules_tagged', 'tagged by Open Food Facts', judged('rules_tagged'), 'sub')}
+      ${row('model', 'Model', judged('model'))}
+      ${row('median', 'Category median', judged('median'))}`;
+
+    $('s2-lead').textContent = `${total} flagged products from the Open Food Facts export of ${dateOnly(r.snapshot_date)}, drawn at random from four lists and judged against the label photo without knowing which list each came from: ${n.error} with a wrong value, ${n.match} matching the label, ${n.unsure} that could not be judged.`;
+
+    const mr = r.comparisons.model_vs_rules, mm = r.comparisons.model_vs_median;
+    $('s2-win').textContent = `When a stage 1 rule flags an entry, a value the rule computes with is wrong in ${pc(r.rules.value.share)}% of cases; `
+      + `when the model flags one, the value it points at is wrong in ${pc(L.model.value.share)}%. `
+      + `${gap(mr.value, 'The model', 'the rules').replace(/^t/, 'T')}.`;
+    $('s2-open').textContent = `Counting a wrong value anywhere in the entry, ${gap(mr.product, 'the model', 'the rules')}. `
+      + `Against the category-median rule, ${gap(mm.value, 'the model', 'the median rule')}.`;
+
+    const u = L.rules_untagged, t = L.rules_tagged;
+    $('s2-untagged').textContent = `${u.product.errors} of ${u.judged} judged had a wrong value somewhere in the entry, ${pc(u.product.share)}% (95% interval ${pc(u.product.interval[0])}–${pc(u.product.interval[1])}%). Of the flags Open Food Facts tags, ${t.product.errors} of ${t.judged}.`;
+    $('f-untagged-t').textContent = `of them not tagged. A hand check found a wrong value in ${u.product.errors} of ${u.judged}`;
+
+    const w = r.rules.weights;
+    $('s2-note').innerHTML = `Each list is a random draw of ${esc(L.model.drawn)} among its flags with a nutrition photo. `
+      + `Products that could not be judged (no readable label, or the label of another version) are left out of every share. `
+      + `The rules weigh their two lists by size: ${fmt(w.rules_untagged)} untagged and ${fmt(w.rules_tagged)} tagged flags with a photo. `
+      + `Intervals: Wilson for one list, Agresti–Caffo for the weighted rules and the differences. `
+      + (r.corrections ? `${r.corrections === 1 ? 'One verdict was' : `${esc(r.corrections)} verdicts were`} corrected by the reviewer after the review; the export and the correction are both kept. ` : '')
+      + `<a href="${REVIEW_DIR}">Verdicts, lists and scoring code</a>`;
   }
 
   // One product at a time: the entry as a nutrition table beside the label photo.
@@ -206,7 +259,7 @@
     $('f-checked-t').textContent = 'products checked';
     $('f-flagged-t').textContent = 'entries contradict themselves';
     $('since').textContent = '';
-    for (const id of ['product', 'checks', 'runs']) $(id).hidden = true;
+    for (const id of ['product', 'checks', 'stage2', 'runs']) $(id).hidden = true;
   }
 
   async function load(name) {
@@ -223,12 +276,15 @@
     if (e.key === 'ArrowRight') showProduct(cur + 1);
   });
 
-  Promise.all([load('latest'), load('history'), load('examples')])
-    .then(([latest, runs, picked]) => {
+  // The stage 2 result is optional: without it the page simply leaves that section out.
+  Promise.all([load('latest'), load('history'), load('examples'), load('stage2').catch(() => null)])
+    .then(([latest, runs, picked, stage2]) => {
       if (!latest.metrics) throw new Error('No run has finished yet');
       doneLoading();
       renderStatus(latest);
       renderChecks(latest.metrics);
+      $('stage2').hidden = !stage2;
+      if (stage2) renderStage2(stage2);
       history = runs;
       renderRuns();
       examples = picked;
