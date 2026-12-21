@@ -189,7 +189,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     result = score(*load(args.review, args.id))
     out = args.review / "stage2-results.json"
-    out.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
+    out.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8", newline="\n")
     for name, r in result["lists"].items():
         print(
             f"{name:<15} judged {r['judged']:>2} (can't tell {r['unsure']}): "
