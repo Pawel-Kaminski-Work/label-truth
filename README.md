@@ -6,7 +6,9 @@
 
 Label Truth checks product data from [Open Food Facts](https://world.openfoodfacts.org). Every day a pipeline takes the products sold in Poland, Germany and the Netherlands, finds entries whose nutrition values contradict each other, and publishes the numbers on a static page. Later stages add a model that flags implausible values and an open-weight vision model that reads the nutrition table from the label photo. When that model is confident, the fix goes through on its own. When it is not, a person decides.
 
-> **Status: stage 1 of 4.** The daily pipeline and the page run. The page goes public together with this repository.
+**Live page: [pawel-kaminski-work.github.io/label-truth](https://pawel-kaminski-work.github.io/label-truth/)**, rebuilt after every daily run.
+
+> **Status: stage 1 of 4 runs; stage 2 is in progress.** The daily pipeline and the page run. Stage 2 has drawn a blind sample of 120 products, which is being checked by hand against the label photos.
 
 ## Why
 
@@ -81,9 +83,11 @@ Tests: `pytest`. The Spark tests are skipped when PySpark is not installed; CI s
 src/label_truth/ingest/     snapshot of the Open Food Facts export (bronze)
 src/label_truth/pipeline/   silver, gold, data-quality expectations, state between runs
 src/label_truth/site/       builds the page from the data of a run
+src/label_truth/model/      stage 2: two rankings of implausible values and the blind review sample
 site/                       the page, the hand-picked example products and the preview image
+review/                     the stage 2 sample, its scoring rules and the page used to judge it
 tests/
-.github/workflows/          CI (tests, lint, secret scan) and the daily pipeline
+.github/workflows/          CI (tests, lint, secret scan) and the daily pipeline, which also publishes the page
 ```
 
 ## Stages
@@ -91,7 +95,7 @@ tests/
 | Stage | What you will see |
 |---|---|
 | 1. Ingest and data layers | A page refreshed every day, showing how many products have internally inconsistent values. **Running.** |
-| 2. Machine learning on numbers | A model that flags implausible values, compared honestly with a simple rule |
+| 2. Machine learning on numbers | A model that flags implausible values, compared honestly with a simple rule. **In progress:** [the blind review](review/README.md) |
 | 3. Vision model with a confidence gate | The label photo, the model's reading, its confidence and the decision. The error rate is measured on a hand-checked sample and shown with its sample size |
 | 4. Power BI | A semantic model on the gold layer, with row-level security by country |
 
